@@ -1,0 +1,1281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<title>EV Monkey | Home EV Charger Installation South East</title>
+<meta name="description" content="Fixed-price home EV charger installation across the South East - most competitive price guaranteed. OZEV approved, NICEIC certified. Book online in minutes.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://evmonkey.co.uk/index.html">
+
+<!-- Open Graph -->
+<meta property="og:title" content="EV Monkey | Home EV Charger Installation South East">
+<meta property="og:description" content="OZEV approved home EV charger installation across West Sussex, East Sussex and Surrey. Fixed prices, no site visit needed. NICEIC certified. Book online.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://evmonkey.co.uk/index.html">
+<meta property="og:image" content="https://evmonkey.co.uk/og-image.jpg">
+<meta property="og:site_name" content="EV Monkey">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="EV Monkey | Home EV Charger Installation South East">
+<meta name="twitter:description" content="OZEV approved home EV charger installation across West Sussex, East Sussex and Surrey. Fixed prices, no site visit needed. NICEIC certified. Book online.">
+<meta name="twitter:image" content="https://evmonkey.co.uk/og-image.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ElectricalContractor",
+  "name": "EV Monkey",
+  "description": "OZEV approved EV charger installation specialist serving West Sussex, East Sussex, Surrey and the wider South East.",
+  "url": "https://evmonkey.co.uk",
+  "telephone": "+447519355304",
+  "areaServed": ["West Sussex", "East Sussex", "Surrey", "Kent", "South London"],
+  "priceRange": "££",
+  "knowsAbout": ["EV charger installation", "Electric vehicle charging points", "OZEV grant applications", "NICEIC electrical certification"],
+  "hasCredential": ["OZEV Approved Installer", "NICEIC Registered"],
+  "sameAs": []
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --neon: #39FF14;
+    --mint: #4ADE80;
+    --forest: #1A4D2E;
+    --deep: #1E3330;
+    --black: #0A1A0A;
+    --offwhite: #F4F8F5;
+    --white: #ffffff;
+    --r: 16px;
+    --rs: 10px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Nunito', Arial, sans-serif;
+    background: var(--offwhite);
+    color: var(--black);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: 76px;
+  }
+
+  /* NAV */
+  nav {
+    background: var(--deep);
+    position: sticky; top: 0; z-index: 100;
+    padding: 0 20px;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 62px;
+    box-shadow: 0 2px 20px rgba(0,0,0,.4);
+  }
+  .nav-mascot { width: 32px; height: 32px; flex-shrink: 0; }
+  .nav-mascot img { width: 100%; height: 100%; object-fit: contain; }
+  .nav-logo { display: flex; align-items: center; gap: 8px; text-decoration: none; }
+  .nav-wordmark { display: flex; flex-direction: column; line-height: 1; }
+  .nav-wordmark b { font-size: 16px; font-weight: 900; color: #fff; letter-spacing: .04em; }
+  .nav-wordmark b em { color: var(--neon); font-style: normal; }
+  .nav-wordmark span { font-size: 9px; font-weight: 700; color: var(--mint); letter-spacing: .07em; }
+  .nav-cta {
+    background: var(--neon); color: var(--black); font-weight: 900; font-size: 13px;
+    padding: 10px 16px; border-radius: 8px; text-decoration: none; white-space: nowrap;
+    cursor: pointer; border: none; display: inline-flex; align-items: center; gap: 6px;
+  }
+  .nav-right { display: flex; align-items: center; gap: 10px; }
+
+  /* HAMBURGER */
+  .hamburger { width: 36px; height: 36px; background: rgba(255,255,255,.08); border: none; border-radius: 8px; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; }
+  .hamburger span { display: block; width: 18px; height: 2px; background: #fff; border-radius: 2px; transition: transform .25s, opacity .25s; }
+  .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .hamburger.open span:nth-child(2) { opacity: 0; }
+  .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+  /* MOBILE MENU */
+  .mobile-menu { display: none; position: fixed; top: 62px; left: 0; right: 0; bottom: 0; background: var(--deep); z-index: 99; flex-direction: column; padding: 24px 22px; gap: 4px; overflow-y: auto; }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a { color: #ffffff; text-decoration: none; font-size: 16px; font-weight: 900; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,.2); }
+  .mobile-menu a:last-child { border-bottom: none; }
+  .mobile-menu-cta { margin-top: 24px; background: var(--neon) !important; color: var(--black) !important; font-weight: 900; font-size: 14px; padding: 14px 20px; border-radius: 8px; text-align: center; border: none; cursor: pointer; font-family: inherit; }
+
+  /* HERO */
+  .hero {
+    background: linear-gradient(rgba(30,51,48,0.72), rgba(30,51,48,0.72)), url('images/asset-df1cd92ded18.png') center center / cover no-repeat;
+    padding: 64px 22px 52px; text-align: center;
+    position: relative; overflow: hidden;
+  }
+  .hero-title { font-size: clamp(30px, 6.6vw, 46px); font-weight: 900; color: #fff; line-height: 1.2; margin-bottom: 12px; }
+  .hero-sub { font-size: 16px; font-weight: 700; color: rgba(255,255,255,.85); margin-bottom: 28px; }
+  .hero-ctas { display: flex; flex-direction: column; gap: 12px; max-width: 360px; margin: 0 auto; }
+
+  /* TRUST TICKER */
+  .ticker { background: var(--neon); overflow: hidden; position: relative; z-index: 2; }
+  .ticker-track {
+    display: flex; align-items: center; width: max-content;
+    padding: 13px 0; animation: tickerScroll 26s linear infinite;
+  }
+  .ticker:hover .ticker-track { animation-play-state: paused; }
+  @keyframes tickerScroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .ticker-track { animation: none; }
+  }
+  .ticker-item {
+    display: flex; align-items: center; gap: 9px; font-size: 12.5px; font-weight: 900;
+    letter-spacing: .07em; text-transform: uppercase; color: var(--black); white-space: nowrap;
+    padding: 0 28px;
+  }
+  .ticker-item svg { width: 15px; height: 15px; flex-shrink: 0; }
+  .ticker-sep { color: rgba(10,26,10,.3); font-size: 15px; line-height: 1; }
+
+  /* BUTTONS */
+  .btn-primary {
+    display: inline-block; background: var(--neon); color: var(--black); font-weight: 900; font-size: 15px;
+    padding: 15px 32px; border-radius: 10px; text-decoration: none; cursor: pointer; border: none;
+    font-family: inherit; transition: transform .15s; text-align: center;
+  }
+  .btn-primary:active { transform: scale(.97); }
+  .btn-outline {
+    display: inline-block; background: transparent; color: #fff; font-weight: 900; font-size: 15px;
+    padding: 15px 32px; border-radius: 10px; text-decoration: none; cursor: pointer; border: 2px solid rgba(255,255,255,.5);
+    font-family: inherit; transition: all .15s; text-align: center;
+  }
+  .btn-outline:hover { border-color: var(--neon); color: var(--neon); }
+  .btn-outline:active { transform: scale(.97); }
+
+  /* CHARGERS SECTION */
+  .chargers {
+    max-width: 1400px; margin: 0 auto; padding: 48px 22px;
+  }
+  .s-label { font-size: 11px; font-weight: 900; color: var(--neon); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 8px; }
+  .s-title { font-size: clamp(24px, 4.5vw, 36px); font-weight: 900; color: var(--black); line-height: 1.2; margin-bottom: 12px; }
+  .s-body { font-size: 16px; font-weight: 600; color: #6a8a6a; line-height: 1.6; margin-bottom: 32px; }
+
+  .charger-list {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 24px; margin-bottom: 32px; align-items: stretch;
+  }
+  .charger-card {
+    background: #fff; border-radius: 12px; overflow: hidden;
+    border: 1px solid #e0e0e0; display: flex; flex-direction: column;
+  }
+  .charger-card.featured {
+    border: 2px solid var(--neon); box-shadow: 0 12px 28px rgba(20,60,20,.12);
+  }
+  .charger-inner { display: flex; flex-direction: column; flex: 1; }
+  .charger-pop-badge {
+    display: block; background: var(--neon); color: var(--black);
+    font-size: 11px; font-weight: 900; letter-spacing: .06em;
+    text-align: center; padding: 6px 12px; text-transform: uppercase;
+  }
+  .charger-img-panel {
+    background: #f4f8f4; display: flex; align-items: center; justify-content: center;
+    padding: 20px 16px; min-height: 160px;
+  }
+  .charger-img-panel img { width: 100%; max-height: 140px; object-fit: contain; }
+  .charger-info {
+    padding: 20px; display: flex; flex-direction: column; flex: 1;
+  }
+  .charger-tier {
+    font-size: 10px; font-weight: 900; letter-spacing: .12em; text-transform: uppercase;
+    color: var(--forest); margin-bottom: 6px;
+  }
+  .charger-name {
+    font-size: 18px; font-weight: 900; line-height: 1.2; margin-bottom: 4px; color: var(--black);
+  }
+  .charger-tagline {
+    font-size: 13px; font-weight: 700; color: #3a5a3a; margin-bottom: 10px; line-height: 1.4;
+  }
+  .charger-model {
+    font-size: 12px; font-weight: 700; color: #6a8a6a; margin-bottom: 14px;
+    padding-bottom: 14px; border-bottom: 1px solid #eee;
+  }
+  .charger-price {
+    font-size: 32px; font-weight: 900; color: var(--black); line-height: 1; margin-bottom: 2px;
+    display: flex; align-items: baseline; gap: 6px; flex-wrap: nowrap; white-space: nowrap;
+  }
+  .charger-price sub { font-size: 12px; font-weight: 700; color: #6a8a6a; bottom: 0; }
+  .price-note {
+    font-size: 12px; font-weight: 600; color: #6a8a6a; margin-bottom: 16px; line-height: 1.4;
+  }
+  .charger-specs {
+    list-style: none; padding: 0; margin: 0 0 18px;
+    display: flex; flex-direction: column; gap: 9px; flex: 1;
+  }
+  .charger-specs li {
+    font-size: 13px; font-weight: 700; padding-left: 24px;
+    position: relative; line-height: 1.3;
+  }
+  .charger-specs li.yes { color: #1a3a24; }
+  .charger-specs li.no { color: #aab8ac; font-weight: 600; }
+  .charger-specs li.yes::before {
+    content: '✓'; position: absolute; left: 0; top: -1px; font-size: 13px; font-weight: 900; color: #1a8a4a;
+  }
+  .charger-specs li.no::before {
+    content: '✕'; position: absolute; left: 0; top: -1px; font-size: 12px; font-weight: 900; color: #c9d3ca;
+  }
+  .charger-cta {
+    display: block; background: var(--neon); color: var(--black); font-size: 14px;
+    font-weight: 900; text-align: center; padding: 13px 16px; border-radius: 8px;
+    text-decoration: none; cursor: pointer; border: none; width: 100%;
+    font-family: inherit; margin-top: auto; text-transform: uppercase; letter-spacing: .05em;
+  }
+  .charger-card.featured .charger-cta {
+    background: var(--black); color: var(--neon);
+  }
+
+  /* INSTALLS SECTION */
+  .installs { width: 100%; padding: 56px 0 64px; background: #f4f8f4; }
+  .installs-inner { max-width: 1200px; margin: 0 auto; padding: 0 22px; }
+  .installs .s-body { margin-bottom: 0; }
+  .install-marquee {
+    margin-top: 32px; overflow: hidden;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+  }
+  .install-track {
+    display: flex; gap: 20px; width: max-content;
+    padding: 4px 22px; animation: installScroll 26s linear infinite;
+  }
+  .install-marquee:hover .install-track { animation-play-state: paused; }
+  @keyframes installScroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .install-track { animation: none; }
+  }
+  .install-card {
+    width: min(80vw, 300px); flex-shrink: 0; background: #fff;
+    border: 1px solid #e0e0e0; border-radius: 12px; overflow: hidden;
+  }
+  .install-photo { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; background: #eef2ee; }
+  .install-caption { padding: 14px 16px; }
+  .install-caption strong { display: block; font-size: 14px; font-weight: 900; color: var(--black); margin-bottom: 2px; }
+  .install-caption span { font-size: 12px; font-weight: 700; color: #6a8a6a; }
+
+  /* REVIEW / STATS SECTION */
+  .reviews { width: 100%; padding: 64px 0; }
+  .reviews-inner { max-width: 1200px; margin: 0 auto; padding: 0 22px; }
+  .reviews .s-title { color: #fff; }
+  .reviews .s-label { color: var(--mint); }
+  .reviews .s-body { color: rgba(255,255,255,.7); margin-bottom: 0; }
+    .stats-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 44px; max-width: 900px; margin-left: auto; margin-right: auto; align-items: stretch; }
+  .stat-item { text-align: center; padding: 28px 22px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.14); border-radius: 16px; transition: transform .2s ease, border-color .2s ease, background-color .2s ease; }
+  .stat-item:hover { transform: translateY(-4px); border-color: rgba(57,255,20,.45); background: rgba(255,255,255,.08); }
+  .stat-number-row { display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 10px; }
+  .stat-number { font-size: clamp(34px, 5.5vw, 48px); font-weight: 900; color: var(--neon); line-height: 1; }
+  .stat-item svg { width: 22px; height: 22px; flex-shrink: 0; }
+  .stat-label { font-size: 13px; font-weight: 700; color: rgba(255,255,255,.7); line-height: 1.5; max-width: 200px; margin: 0 auto; letter-spacing: .01em; }
+  @media (max-width: 700px) {
+    .stats-row { grid-template-columns: 1fr; gap: 14px; }
+    .stat-item { padding: 24px 20px; }
+  }
+
+  /* WHY SECTION */
+  .why {
+    max-width: 1200px; margin: 0 auto; padding: 64px 22px;
+  }
+  .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+  .why-card { background: #f8faf8; border-radius: 12px; padding: 28px 24px; text-align: center; }
+  .why-icon { font-size: 44px; margin-bottom: 12px; display: block; }
+  .why-card h4 { font-size: 17px; font-weight: 900; color: var(--black); margin-bottom: 10px; }
+  .why-card p { font-size: 14px; font-weight: 600; color: #5a7a5a; line-height: 1.6; margin: 0; }
+  .founder { padding: 60px 22px; }
+  .founder-inner { max-width: 940px; margin: 0 auto; display: flex; align-items: center; gap: 44px; }
+  .founder .s-label { color: var(--mint); }
+  .founder-photo { flex: 0 0 240px; }
+  .founder-photo img { width: 100%; height: auto; display: block; border-radius: 16px; }
+  .founder-content { flex: 1; min-width: 0; }
+  .founder-bio { font-size: 15px; font-weight: 600; color: rgba(255,255,255,.75); line-height: 1.7; margin: 0 0 14px; }
+  .founder-sign { font-size: 13px; font-weight: 800; color: var(--neon); margin-top: 6px; }
+  @media (max-width: 760px) {
+    .founder-inner { flex-direction: column; text-align: center; gap: 22px; }
+    .founder-photo { flex: 0 0 auto; width: 190px; }
+  }
+
+  /* FAQ SECTION */
+  .faq {
+    max-width: 1200px; margin: 0 auto; padding: 64px 22px;
+  }
+  .faq-list { max-width: 780px; margin: 0 auto; }
+  .faq-item { background: #fff; border-radius: 12px; overflow: hidden; border: 1px solid #e0e0e0; margin-bottom: 12px; }
+  .faq-q {
+    width: 100%; padding: 20px 24px; background: #fff; border: none; cursor: pointer;
+    display: flex; justify-content: space-between; align-items: center; font-size: 15px; font-weight: 800;
+    color: var(--black); text-align: left; font-family: inherit; transition: background .15s;
+  }
+  .faq-q:hover { background: #f8faf8; }
+  .faq-icon { font-size: 18px; font-weight: 900; color: var(--neon); transition: transform .2s; }
+  .faq-item.open .faq-icon { transform: rotate(45deg); }
+  .faq-a { max-height: 0; overflow: hidden; transition: max-height .3s ease; }
+  .faq-item.open .faq-a { max-height: 500px; }
+  .faq-a-inner { padding: 0 24px 20px; font-size: 14px; font-weight: 600; color: #4a6a4a; line-height: 1.7; }
+
+  /* SURVEY SECTION */
+  .survey-trigger-section {
+    background: var(--deep);
+    padding: 48px 22px; text-align: center;
+  }
+  .survey-trigger-section .s-label { color: rgba(255,255,255,.6); }
+  .survey-trigger-section .s-title { color: #fff; }
+  .survey-trigger-section .s-body { color: rgba(255,255,255,.7); }
+
+  /* FOOTER */
+  footer {
+    background: var(--deep); color: #fff; padding: 48px 22px 32px; text-align: center;
+    border-top: 1px solid rgba(255,255,255,.1); max-width: 100%;
+  }
+  .footer-logo { display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 16px; }
+  .footer-mascot { width: 36px; height: 36px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+  .footer-mascot img { width: 100%; height: 100%; object-fit: contain; }
+  .footer-logo-text { font-size: 15px; font-weight: 900; color: #fff; letter-spacing: .02em; }
+  .footer-logo-text em { color: var(--neon); font-style: normal; }
+  .footer-sub { font-size: 13px; font-weight: 600; color: rgba(255,255,255,.65); line-height: 1.6; margin: 12px 0 24px; }
+  .footer-cred { display: inline-block; font-size: 12px; font-weight: 700; color: var(--mint); margin: 6px 12px; }
+  .trust-badges { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; margin: 4px 0 22px; }
+  .trust-badge { background: #fff; border-radius: 10px; padding: 9px 16px; display: flex; align-items: center; justify-content: center; height: 30px; box-shadow: 0 3px 10px rgba(0,0,0,.18); }
+  .trust-badge img { height: 22px; width: auto; display: block; }
+  .trust-badge-google span { font-size: 13px; font-weight: 800; color: #3c4043; margin-left: 7px; white-space: nowrap; }
+  .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 18px; margin: 20px 0; }
+  .footer-links a { color: rgba(255,255,255,.65); text-decoration: none; font-size: 13px; font-weight: 600; transition: color .15s; }
+  .footer-links a:hover { color: var(--neon); }
+  .footer-signoff { font-size: 11px; font-weight: 600; color: rgba(255,255,255,.4); margin-top: 24px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.08); line-height: 1.6; }
+
+  /* STICKY BAR */
+  .sticky-bar {
+    position: fixed; bottom: 0; left: 0; right: 0; background: var(--deep); padding: 14px 16px;
+    display: flex; align-items: center; justify-content: space-between; gap: 16px; z-index: 250;
+    box-shadow: 0 -2px 16px rgba(0,0,0,.2); border-top: 1px solid rgba(255,255,255,.1);
+  }
+  .sticky-text { flex: 1; }
+  .sticky-text strong { color: #fff; font-size: 13px; font-weight: 900; display: block; margin-bottom: 2px; }
+  .sticky-text span { color: rgba(255,255,255,.6); font-size: 11px; font-weight: 600; display: block; }
+  .sticky-btn {
+    background: var(--neon); color: var(--black); font-weight: 900; font-size: 12px;
+    padding: 11px 18px; border: none; border-radius: 8px; cursor: pointer; font-family: inherit; white-space: nowrap;
+  }
+
+  /* WHATSAPP */
+  .whatsapp-float {
+    position: fixed; bottom: 88px; right: 16px; z-index: 300;
+  }
+  .whatsapp-btn {
+    display: inline-flex; align-items: center; gap: 8px; background: #25D366; color: #fff;
+    font-family: inherit; font-weight: 900; font-size: 14px; padding: 12px 20px;
+    border-radius: 999px; text-decoration: none; white-space: nowrap; border: none;
+    box-shadow: 0 4px 16px rgba(37,211,102,.3); cursor: pointer;
+  }
+  .whatsapp-btn svg { width: 20px; height: 20px; }
+
+  /* MODAL */
+  .modal-overlay {
+    position: fixed; inset: 0; background: rgba(0,0,0,.6); z-index: 1000;
+    display: flex; align-items: flex-start; justify-content: center; padding: 20px;
+    overflow-y: auto;
+    opacity: 0; visibility: hidden; transition: opacity .2s, visibility .2s;
+  }
+  .modal-overlay.open { opacity: 1; visibility: visible; }
+  .modal { background: #fff; border-radius: 16px; width: 100%; max-width: 460px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,.3); }
+  .modal-header { background: var(--neon); padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; }
+  .modal-title { font-size: 16px; font-weight: 900; color: var(--black); }
+  .modal-close { background: none; border: none; font-size: 28px; cursor: pointer; color: rgba(0,0,0,.5); width: 36px; height: 36px; }
+
+  /* FORM */
+  .sq-opt {
+    width: 100%; padding: 12px 14px; background: #fff; border: 2px solid #e0e0e0;
+    border-radius: 9px; font-size: 13px; font-weight: 700; cursor: pointer; text-align: left;
+    font-family: inherit; color: var(--black); transition: border-color .15s; margin-bottom: 8px;
+  }
+  .sq-opt:hover { border-color: var(--neon); }
+  .sq-opt.selected { border-color: var(--neon); background: #f0fff0; }
+  .sq-input {
+    width: 100%; padding: 13px 15px; border: 2px solid #e0e0e0; border-radius: 9px;
+    font-size: 16px; font-family: inherit; font-weight: 600; color: var(--black);
+    outline: none; transition: border-color .15s; box-sizing: border-box; margin-bottom: 10px;
+  }
+  .sq-input:focus { border-color: var(--neon); }
+
+  /* NAV LINKS - DESKTOP ONLY */
+  .nav-links { display: none; }
+  @media(min-width: 900px) {
+    .nav-links { display: flex; align-items: center; gap: 4px; flex: 1; margin: 0 24px; }
+    .nav-links a { color: rgba(255,255,255,.75); text-decoration: none; font-size: 13px; font-weight: 800; padding: 7px 12px; border-radius: 8px; transition: color .15s, background .15s; white-space: nowrap; }
+    .nav-links a:hover { color: #fff; background: rgba(255,255,255,.08); }
+    .nav-links a.active { color: var(--neon); }
+    .hamburger { display: none; }
+  }
+
+  /* CHARGER GRID - RESPONSIVE 3 COLUMN LAYOUT */
+  @media(max-width: 900px) {
+    .charger-list { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media(max-width: 600px) {
+    .charger-list { grid-template-columns: 1fr; }
+  }
+
+/* CHARGER "OTHER BRANDS" CTA BUBBLE */
+  .charger-other-cta { background: #f4f8f4; border: 1px dashed #c3d6c5; border-radius: 14px; padding: 24px 28px; margin-top: 8px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+  .charger-other-cta-text { font-size: 15px; font-weight: 600; color: #3a5a3e; line-height: 1.6; flex: 1; min-width: 240px; }
+  .charger-other-cta-text strong { display: block; font-size: 16px; font-weight: 900; color: var(--black); margin-bottom: 4px; }
+  .charger-other-cta-btn { flex-shrink: 0; width: auto; margin-top: 0; padding: 13px 26px; }
+  @media (max-width: 600px) { .charger-other-cta { flex-direction: column; align-items: stretch; text-align: center; } .charger-other-cta-btn { width: 100%; } }
+
+  /* CENTER HEADINGS TO MATCH CENTERED CONTENT BELOW */
+  .reviews .s-label, .reviews .s-title { text-align: center; }
+  .reviews .s-body { text-align: center; max-width: 640px; margin: 0 auto; }
+  .faq .s-label, .faq .s-title { text-align: center; }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PD1Y5LEYR2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PD1Y5LEYR2');
+  gtag('config', 'AW-18393480285');
+  function gtagReportConversion(sendTo, url) {
+    var callback = function () {
+      if (typeof(url) != 'undefined') {
+        window.location = url;
+      }
+    };
+    gtag('event', 'conversion', {
+        'send_to': sendTo,
+        'value': 1.0,
+        'currency': 'GBP',
+        'event_callback': callback
+    });
+    return false;
+  }
+</script>
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="index.html">
+    <div class="nav-mascot"><img src="images/asset-756c72f34ef3.png" alt="EV Monkey"></div>
+    <span class="nav-wordmark"><b>EV<em>Monkey</em></b></span>
+  </a>
+  <div class="nav-links">
+    <a href="index.html" class="active">Home</a>
+    <a href="petrol-vs-ev.html" class="">Petrol vs EV</a>
+    <a href="pricing.html" class="">Pricing</a>
+    <a href="guides.html" class="">Guides</a>
+    <a href="contact.html" id="nav-contact">Contact</a>
+    <a href="commercial.html" class="">Commercial</a>
+  </div>
+  <div class="nav-right">
+    <a class="nav-cta" href="tel:+447519355304" onclick="return gtagReportConversion('AW-18393480285/HHl0CNGNt4UdEN342MJE', 'tel:+447519355304')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px;flex-shrink:0;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>07519 355304</a>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav><section class="hero">
+  <h1 class="hero-title">The South East's leading EV Charger installer.</h1>
+  <p class="hero-sub">Fixed Prices. No Faff. <span style="color:var(--neon);">Most competitive price guaranteed.</span></p>
+  <div class="hero-ctas">
+    <a class="btn-primary" href="#" onclick="openSurvey(event)">Find out your price</a>
+    <a class="btn-outline" href="#chargers">Browse chargers</a>
+  </div>
+</section>
+<div class="ticker">
+  <div class="ticker-track">
+    <span class="ticker-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>2 Year Warranty Included</span>
+    <span class="ticker-sep">&#9670;</span>
+    <span class="ticker-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41L11 3.83A2 2 0 0 0 9.59 3.24L3 3v6.59a2 2 0 0 0 .59 1.41l9.58 9.58a2 2 0 0 0 2.83 0l4.59-4.59a2 2 0 0 0 0-2.83z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>Transparent Pricing</span>
+    <span class="ticker-sep">&#9670;</span>
+    <span class="ticker-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>5&#9733; on Google &amp; Checkatrade</span>
+    <span class="ticker-sep">&#9670;</span>
+    <span class="ticker-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>Local Competitive Price Guarantee</span>
+    <span class="ticker-sep">&#9670;</span>
+    <span class="ticker-item" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>2 Year Warranty Included</span>
+    <span class="ticker-sep" aria-hidden="true">&#9670;</span>
+    <span class="ticker-item" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41L11 3.83A2 2 0 0 0 9.59 3.24L3 3v6.59a2 2 0 0 0 .59 1.41l9.58 9.58a2 2 0 0 0 2.83 0l4.59-4.59a2 2 0 0 0 0-2.83z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>Transparent Pricing</span>
+    <span class="ticker-sep" aria-hidden="true">&#9670;</span>
+    <span class="ticker-item" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>5&#9733; on Google &amp; Checkatrade</span>
+    <span class="ticker-sep" aria-hidden="true">&#9670;</span>
+    <span class="ticker-item" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>Local Competitive Price Guarantee</span>
+    <span class="ticker-sep" aria-hidden="true">&#9670;</span>
+  </div>
+</div>
+<section style="background:#ffffff;" class="chargers" id="chargers">
+  <div class="s-label">What we install</div>
+  <div class="s-title">Our charger picks.</div>
+  <p class="s-body">Fixed price. Includes supply, install, warranty.</p>
+  <p style="font-size:14px;font-weight:600;color:#4a6a4e;line-height:1.7;margin-bottom:28px;max-width:640px;">Every price covers the charger, a full install, up to 10m of cable and a standard consumer unit, as long as you've got off-street parking. Something different about your place? We'll price up anything extra before you commit to a thing.</p>
+
+  <div class="charger-list">
+
+    <!-- SYNC ENERGY — BASIC -->
+    <div class="charger-card">
+      <div class="charger-inner">
+        <div class="charger-img-panel">
+          <img src="images/asset-713789604608.avif" alt="Sync Energy Wall Charger 2">
+        </div>
+        <div class="charger-info">
+          <div class="charger-tier">Basic</div>
+          <div class="charger-name">Sync Energy Wall Charger 2</div>
+          <p class="charger-tagline">Reliable everyday charging, no frills.</p>
+          <div class="charger-model">7.4kW · Tethered 7.5m cable</div>
+          <div class="charger-price">£899 <sub>fixed price</sub></div>
+          <p class="price-note">Confirmed by phone or WhatsApp</p>
+          <ul class="charger-specs">
+            <li class="yes">WiFi + app control</li>
+            <li class="no">Smart off-peak scheduling</li>
+            <li class="no">Solar integration</li>
+            <li class="no">Load balancing</li>
+            <li class="yes">OZEV grant eligible</li>
+            <li class="yes">2 year workmanship guarantee</li>
+          </ul>
+          <a href="#" onclick="openSurvey(event,'sync')" class="charger-cta">Claim limited time offer</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- OHME EPOD — POPULAR -->
+    <div class="charger-card featured">
+      <div class="charger-pop-badge">⭐ Most Popular</div>
+      <div class="charger-inner">
+        <div class="charger-img-panel">
+          <img src="images/asset-70e3f62eedf8.webp" alt="Ohme ePod Smart Charger">
+        </div>
+        <div class="charger-info">
+          <div class="charger-tier">Standard · Most popular</div>
+          <div class="charger-name">Ohme ePod 7.4kW</div>
+          <p class="charger-tagline">Smart charging that saves you money.</p>
+          <div class="charger-model">7.4kW · Smart socket</div>
+          <div class="charger-price">£1,049 <sub>fixed price</sub></div>
+          <p class="price-note">Confirmed by phone or WhatsApp</p>
+          <ul class="charger-specs">
+            <li class="yes">WiFi + app control</li>
+            <li class="yes">Smart off-peak scheduling</li>
+            <li class="yes">Solar integration</li>
+            <li class="no">Load balancing</li>
+            <li class="yes">OZEV grant eligible</li>
+            <li class="yes">2 year workmanship guarantee</li>
+          </ul>
+          <a href="#" onclick="openSurvey(event,'ohme')" class="charger-cta">Claim limited time offer</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- HYPERVOLT — PREMIUM -->
+    <div class="charger-card">
+      <div class="charger-inner">
+        <div class="charger-img-panel">
+          <img src="images/asset-e164e70638e2.webp" alt="Hypervolt Home 3 Pro">
+        </div>
+        <div class="charger-info">
+          <div class="charger-tier">Premium</div>
+          <div class="charger-name">Hypervolt Home 3 Pro</div>
+          <p class="charger-tagline">Every feature, fully loaded.</p>
+          <div class="charger-model">7kW · Tethered Type 2, gloss-black</div>
+          <div class="charger-price">£1,275 <sub>fixed price</sub></div>
+          <p class="price-note">Confirmed by phone or WhatsApp</p>
+          <ul class="charger-specs">
+            <li class="yes">WiFi + app control</li>
+            <li class="yes">Smart off-peak scheduling</li>
+            <li class="yes">Solar integration</li>
+            <li class="yes">Load balancing</li>
+            <li class="yes">OZEV grant eligible</li>
+            <li class="yes">2 year workmanship guarantee</li>
+          </ul>
+          <a href="#" onclick="openSurvey(event,'hypervolt')" class="charger-cta">Claim limited time offer</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="charger-other-cta">
+    <div class="charger-other-cta-text"><strong>Don't see the charger you want?</strong>Don't worry — we fit all major brands. Submit your details and we'll price your charger with our competitive price guarantee.</div>
+    <a href="#" onclick="openSurvey(event)" class="charger-cta charger-other-cta-btn">Submit my details</a>
+  </div>
+
+</section>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="petrol-vs-ev.html">Petrol vs EV</a>
+  <a href="pricing.html">Pricing</a>
+  <a href="guides.html">Guides</a>
+  <a href="contact.html">Contact</a>
+  <a href="commercial.html">Commercial</a>
+  <a class="mobile-menu-cta" href="#" onclick="openSurvey(event)">See your price</a>
+</div>
+
+<section style="background:var(--neon);padding:36px 20px;text-align:center;">
+  <div style="font-size:11px;font-weight:900;color:rgba(0,0,0,0.5);text-transform:uppercase;letter-spacing:0.12em;margin-bottom:8px;">Fixed prices. No surprises.</div>
+  <div style="font-size:clamp(22px,4vw,32px);font-weight:900;color:#0a1a0a;line-height:1.15;margin-bottom:6px;">Lock in your fixed price.</div>
+  <div style="font-size:14px;font-weight:700;color:rgba(0,0,0,0.55);margin-bottom:20px;">No site visit needed to confirm your cost. We just confirm the details before locking in your price.</div>
+  <a href="#" onclick="openSurvey(event)" style="display:inline-block;background:var(--black);color:var(--neon);font-size:15px;font-weight:900;padding:15px 32px;border-radius:10px;text-decoration:none;">Get started ⚡</a>
+</section>
+<section style="background:#f4f8f4;" class="installs">
+  <div class="installs-inner">
+    <div class="s-label">This week's installs</div>
+    <div class="s-title">Real work by our team.</div>
+    <p class="s-body">A few completed jobs from around the South East this week.</p>
+  </div>
+  <div class="install-marquee">
+    <div class="install-track">
+    <div class="install-card">
+      <img class="install-photo" src="images/asset-8cd79a2a34a7.jpg" alt="Tethered Smart Charger">
+      <div class="install-caption">
+        <strong>Tethered Smart Charger</strong>
+        <span>Completed this week · Burgess Hill</span>
+      </div>
+    </div>
+    <div class="install-card">
+      <img class="install-photo" src="images/asset-869fca64b16b.jpg" alt="Zappi Charger Install">
+      <div class="install-caption">
+        <strong>Zappi Charger Install</strong>
+        <span>Completed this week · Kent</span>
+      </div>
+    </div>
+    <div class="install-card">
+      <img class="install-photo" src="images/asset-373fefea3e6f.jpg" alt="myenergi Zappi Install">
+      <div class="install-caption">
+        <strong>myenergi Zappi Install</strong>
+        <span>Completed this week · Brighton and Hove</span>
+      </div>
+    </div>
+    <div class="install-card">
+      <img class="install-photo" src="images/asset-8d11b50e7b39.jpg" alt="myenergi Zappi Install">
+      <div class="install-caption">
+        <strong>myenergi Zappi Install</strong>
+        <span>Completed this week · Horsham</span>
+      </div>
+    </div>
+    <div class="install-card" aria-hidden="true">
+      <img class="install-photo" src="images/asset-8cd79a2a34a7.jpg" alt="Tethered Smart Charger">
+      <div class="install-caption">
+        <strong>Tethered Smart Charger</strong>
+        <span>Completed this week · Burgess Hill</span>
+      </div>
+    </div>
+    <div class="install-card" aria-hidden="true">
+      <img class="install-photo" src="images/asset-869fca64b16b.jpg" alt="Zappi Charger Install">
+      <div class="install-caption">
+        <strong>Zappi Charger Install</strong>
+        <span>Completed this week · Kent</span>
+      </div>
+    </div>
+    <div class="install-card" aria-hidden="true">
+      <img class="install-photo" src="images/asset-373fefea3e6f.jpg" alt="myenergi Zappi Install">
+      <div class="install-caption">
+        <strong>myenergi Zappi Install</strong>
+        <span>Completed this week · Brighton and Hove</span>
+      </div>
+    </div>
+    <div class="install-card" aria-hidden="true">
+      <img class="install-photo" src="images/asset-8d11b50e7b39.jpg" alt="myenergi Zappi Install">
+      <div class="install-caption">
+        <strong>myenergi Zappi Install</strong>
+        <span>Completed this week · Horsham</span>
+      </div>
+    </div>
+    </div>
+    </div>
+</section>
+
+<section style="background:var(--deep);" class="reviews">
+  <div class="reviews-inner">
+    <div class="s-label">Reviews</div>
+    <div class="s-title">5 stars, every time.</div>
+    <p class="s-body">The numbers speak for themselves.</p>
+    <div class="stats-row">
+      <div class="stat-item">
+        <div class="stat-number-row">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+          <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+          <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
+          <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+        </svg>
+          <span class="stat-number">100%</span>
+        </div>
+        <div class="stat-label">5-star reviews on Google</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number-row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--neon)">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          <path d="M9 12l2 2 4-4"/>
+        </svg>
+          <span class="stat-number">100%</span>
+        </div>
+        <div class="stat-label">5-star reviews on Checkatrade</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number-row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--neon)">
+          <circle cx="12" cy="12" r="9"/>
+          <path d="M8 13.5s1.5 2 4 2 4-2 4-2"/>
+          <line x1="9" y1="9" x2="9.01" y2="9"/>
+          <line x1="15" y1="9" x2="15.01" y2="9"/>
+        </svg>
+          <span class="stat-number">97%</span>
+        </div>
+        <div class="stat-label">say the process was easier than any other installer</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:#ffffff;" class="why">
+  <div class="s-label">Why choose EV Monkey</div>
+  <div class="s-title">Why people in the South East are choosing us.</div>
+  <p class="s-body">Straight answers. Fixed prices. No faff. Here's what makes the difference.</p>
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="why-icon">🎯</div>
+      <h4>No Site Visit Required</h4>
+      <p>Answer a few quick questions online and get your fixed price straight away. We confirm the details by phone or WhatsApp — no waiting for an engineer visit first.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">🛡️</div>
+      <h4>2 Year Guarantee</h4>
+      <p>Every charger we install comes with a 2 year workmanship guarantee. If something's not right, we fix it. Simple as that.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">✅</div>
+      <h4>NICEIC Certified</h4>
+      <p>All our work is certified to Part P regulations by NICEIC-registered engineers. No shortcuts, no grey areas — done properly every time.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">⚡</div>
+      <h4>Zero Faff</h4>
+      <p>Pick your charger, answer a few quick questions, get your price instantly. We confirm everything by phone or WhatsApp and lock in your installation date. That's it.</p>
+    </div>
+  </div>
+</section>
+<section style="background:var(--deep);" class="founder">
+  <div class="founder-inner">
+    <div class="founder-photo"><img src="images/asset-b9a90fed4b81.webp" alt="Jack, founder of EV Monkey"></div>
+    <div class="founder-content">
+      <div class="s-label">Meet Jack</div>
+      <div class="s-title" style="color:#fff">Who's behind the business?</div>
+      <p class="founder-bio">Jack started in the electrical trade at 17. After qualifying, he built up his own successful electrical business from scratch in Burgess Hill, West Sussex. As EV installs became a bigger and bigger part of the work, he kept seeing the same problem: customers stuck trawling through electricians and quotes, with no easy way to tell who actually knew what they were doing.</p>
+      <p class="founder-bio">Nearly 10 years into the industry now, Jack's known as much for how he deals with customers as the standard of his work &mdash; it's why the reviews look the way they do. EV Monkey exists so you get that same standard, without the guesswork.</p>
+      <div class="founder-sign">Jack &middot; Founder, EV Monkey</div>
+    </div>
+  </div>
+</section>
+<section style="background:#f4f8f4;" class="faq">
+  <div class="s-label">Questions</div>
+  <div class="s-title">The stuff people ask.</div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)"><span>Do I qualify for the OZEV grant?</span><div class="faq-icon">+</div></button>
+      <div class="faq-a"><div class="faq-a-inner">The OZEV grant now mainly covers renters, flat owners and homes with only on-street parking — most driveway installs no longer qualify. Either way, you'll get our most competitive price on the charger and install, backed by our price guarantee.</div></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)"><span>Do I need a site visit before getting a quote?</span><div class="faq-icon">+</div></button>
+      <div class="faq-a"><div class="faq-a-inner">No. Answer a few quick questions about your property and you'll get an instant fixed price on the website. We just confirm the details by phone or WhatsApp before booking your installation.</div></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)"><span>Which charger is right for me?</span><div class="faq-icon">+</div></button>
+      <div class="faq-a"><div class="faq-a-inner">The Sync is a solid, reliable everyday charger. The Ohme ePod is our most popular — smart scheduling saves money automatically. The Hypervolt is the premium build with the best app and longest warranty. Our survey helps narrow it down.</div></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)"><span>How long does installation take?</span><div class="faq-icon">+</div></button>
+      <div class="faq-a"><div class="faq-a-inner">Most installs are done in 3–4 hours. We don't double-book engineers — you get our full attention on the day.</div></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)"><span>Which areas do you cover?</span><div class="faq-icon">+</div></button>
+      <div class="faq-a"><div class="faq-a-inner">West Sussex, East Sussex, Surrey, Kent and South London. Based in West Sussex, we're typically with most customers within a few days of booking.</div></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)"><span>I haven't bought an EV yet — can I still get a quote?</span><div class="faq-icon">+</div></button>
+      <div class="faq-a"><div class="faq-a-inner">Absolutely. Plenty of people get their charger sorted before delivery day so it's ready to go. We'll confirm your car's connector type when you're ready and adjust if needed — at no extra cost.</div></div>
+    </div>
+  </div>
+</section>
+<section class="survey-trigger-section" id="survey">
+  <div class="s-label">Get started</div>
+  <div class="s-title" style="color:#fff">Ready to get sorted? ⚡</div>
+  <p class="s-body">Takes 3 minutes. Get your price instantly. We confirm on WhatsApp.</p>
+  <a class="btn-primary" href="#" onclick="openSurvey(event)" style="max-width:320px;margin:8px auto 0;display:block">See your price</a>
+  <p style="color:rgba(255,255,255,.55);font-size:13px;font-weight:700;margin:16px 0 6px;">Already know what you want?</p>
+  <a class="btn-outline" href="#" onclick="openBooking(event)" style="max-width:320px;margin:0 auto;display:block;border-color:rgba(255,255,255,.4);color:#fff;">Book your installation</a>
+</section><footer>
+  <div class="footer-logo">
+    <div class="footer-mascot"><img src="images/asset-756c72f34ef3.png" alt="EV Monkey"></div>
+    <span class="footer-logo-text">EV<em>Monkey</em></span>
+  </div>
+  <p class="footer-sub">Switch to an EV and charge at home for 73% less than petrol. One-Stop-Shop — No Monkey Business.<br>Based in West Sussex. OZEV Approved. NICEIC Registered.</p>
+  <div class="trust-badges">
+    <div class="trust-badge"><img src="images/asset-f974d4b0990b.png" alt="NICEIC Approved Contractor"></div>
+    <div class="trust-badge"><img src="images/asset-05dcabab9f4a.png" alt="Checkatrade Approved Member"></div>
+    <div class="trust-badge trust-badge-google"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="width:20px;height:20px;flex-shrink:0;">
+          <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+          <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+          <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
+          <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+        </svg><span>5.0 on Google</span></div>
+  </div>
+  <div class="footer-creds">
+    <span class="footer-cred">🛡️ OZEV Approved</span>
+    <span class="footer-cred">🔧 2 Year Guarantee</span>
+    <span class="footer-cred">💰 Fixed Prices</span>
+  </div>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="petrol-vs-ev.html">Petrol vs EV</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="guides.html">Guides</a>
+    <a href="contact.html" id="nav-contact">Contact</a>
+    <a href="commercial.html">Commercial</a>
+    <a href="#">Privacy</a>
+  </div>
+  <div class="footer-links" style="margin-top:8px;">
+    <span style="font-size:11px;font-weight:800;color:rgba(255,255,255,.3);letter-spacing:.08em;text-transform:uppercase;">Areas we serve</span>
+    <a href="ev-charger-installation-west-sussex.html">West Sussex</a>
+    <a href="ev-charger-installation-east-sussex.html">East Sussex</a>
+    <a href="ev-charger-installation-surrey.html">Surrey</a>
+  </div>
+  <p class="footer-signoff">© 2026 EV Monkey · West Sussex · South East · <em>No monkey business.</em><br>
+  <span style="font-size:12px;color:rgba(255,255,255,.5);font-weight:600;">EV Monkey is a trading name of ENRG Electrical Group Ltd · Company No. 16380762</span></p>
+</footer>
+<script>
+function toggleMenu() {
+  const h = document.getElementById('hamburger');
+  const m = document.getElementById('mobileMenu');
+  h.classList.toggle('open');
+  m.classList.toggle('open');
+  document.body.style.overflow = m.classList.contains('open') ? 'hidden' : '';
+}
+</script>
+
+<!-- STICKY BAR -->
+<div class="sticky-bar">
+  <div class="sticky-text">
+    <strong>Get your price today</strong>
+    <span>Fixed price · 10% deposit to book · balance on the day</span>
+  </div>
+  <button class="sticky-btn" onclick="openSurvey(event)">See your price</button>
+</div>
+
+<!-- SURVEY MODAL -->
+<div class="modal-overlay" id="surveyOverlay" onclick="closeSurveyOnOverlay(event)">
+  <div class="modal" id="surveyModal" style="max-width:460px;">
+    <div class="modal-header">
+      <span class="modal-title">Find out your price ⚡</span>
+      <button class="modal-close" onclick="closeSurvey()">×</button>
+    </div>
+    <div id="surveyFormWrap" style="padding:20px 24px 24px;">
+      <div style="margin-bottom:18px;">
+        <div style="font-size:11px;font-weight:800;color:#3a7a4a;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:8px;">Do you have off-street parking?</div>
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          <button type="button" class="sq-opt" onclick="selectOpt(this,'parking','Yes — driveway, garage or carport')">✅ Yes — driveway, garage or carport</button>
+          <button type="button" class="sq-opt" onclick="selectOpt(this,'parking','No — street parking only')">❌ No — street parking only</button>
+        </div>
+        <div id="sq-no-parking" style="display:none;margin-top:10px;padding:12px;background:#fff3cd;border-radius:8px;font-size:13px;color:#856404;font-weight:600;">Unfortunately we can only install where there is private off-street parking.</div>
+      </div>
+      <div style="margin-bottom:18px;">
+        <div style="font-size:11px;font-weight:800;color:#3a7a4a;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:8px;">Do you already have an EV?</div>
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          <button type="button" class="sq-opt" onclick="selectOpt(this,'ev','Yes — I have one now')">✅ Yes, I have one now</button>
+          <button type="button" class="sq-opt" onclick="selectOpt(this,'ev','On order or buying soon')">🚗 On order or buying soon</button>
+          <button type="button" class="sq-opt" onclick="selectOpt(this,'ev','Just exploring prices')">🔍 Just exploring prices</button>
+        </div>
+      </div>
+      <div style="margin-bottom:18px;">
+        <div style="font-size:11px;font-weight:800;color:#3a7a4a;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:8px;">Preferred charger (optional)</div>
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          <button type="button" class="sq-opt sq-opt-charger" onclick="selectOpt(this,'charger','Sync Energy Wall Charger 2')">
+            <span style="font-weight:900;">Sync Energy <span style="font-size:10px;background:#e8f5e8;color:#1a4d2e;border-radius:4px;padding:2px 7px;margin-left:4px;font-weight:800;">BASIC</span></span>
+            <span style="font-size:11px;opacity:0.7;display:block;margin-top:2px;">Standard app · fixed charging schedules</span>
+          </button>
+          <button type="button" class="sq-opt sq-opt-charger" onclick="selectOpt(this,'charger','Ohme ePod 7.4kW')">
+            <span style="font-weight:900;">Ohme ePod <span style="font-size:10px;background:#fff3cd;color:#856404;border-radius:4px;padding:2px 7px;margin-left:4px;font-weight:800;">POPULAR</span></span>
+            <span style="font-size:11px;opacity:0.7;display:block;margin-top:2px;">Smart tariff · auto cheapest rate · app control</span>
+          </button>
+          <button type="button" class="sq-opt sq-opt-charger" onclick="selectOpt(this,'charger','Hypervolt Home 3 Pro')">
+            <span style="font-weight:900;">Hypervolt <span style="font-size:10px;background:#1a4d2e;color:#fff;border-radius:4px;padding:2px 7px;margin-left:4px;font-weight:800;">PREMIUM</span></span>
+            <span style="font-size:11px;opacity:0.7;display:block;margin-top:2px;">Solar compatible · load balancing · advanced scheduling</span>
+          </button>
+          <button type="button" class="sq-opt" onclick="selectOpt(this,'charger','Not sure yet')">Not sure yet — help me choose</button>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:16px;">
+        <input type="text" id="sq-name" class="sq-input" placeholder="Your full name" autocomplete="name">
+        <input type="tel" id="sq-phone" class="sq-input" placeholder="Mobile number" autocomplete="tel">
+        <input type="email" id="sq-email" class="sq-input" placeholder="Email address" autocomplete="email">
+        <input type="text" id="sq-postcode" class="sq-input" placeholder="Your postcode" autocomplete="postal-code">
+      </div>
+      <button id="sq-submit" onclick="submitSurvey()" style="width:100%;padding:15px;background:#39FF14;color:#0a1a0a;font-size:15px;font-weight:900;border:none;border-radius:10px;cursor:pointer;font-family:inherit;">Request my price</button>
+      <p style="font-size:11px;color:#aaa;text-align:center;margin-top:10px;">We'll call or WhatsApp you — no spam, ever.</p>
+    </div>
+    <div id="surveySuccess" style="display:none;padding:32px 24px;text-align:center;">
+      <div style="width:56px;height:56px;background:#e8f5e8;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-size:28px;">✅</div>
+      <h3 style="font-size:20px;font-weight:900;color:#0a1a0a;margin-bottom:8px;">Thank you — we'll be in touch soon!</h3>
+      <p style="font-size:14px;color:#4a6e50;line-height:1.7;margin-bottom:20px;">We've sent an instant price estimate to your email. One of our team will also call or WhatsApp you as soon as possible to confirm your property details and lock in your fixed price.</p>
+      <div style="background:#f6faf6;border-radius:10px;padding:16px;text-align:left;margin-bottom:16px;">
+        <div style="font-size:13px;font-weight:700;color:#4a6e50;line-height:2.2;">✅ &nbsp;No commitment required<br>✅ &nbsp;Fixed price confirmed on the call<br>✅ &nbsp;Most customers installed within the week<br>✅ &nbsp;No monkey business</div>
+      </div>
+      <p style="font-size:12px;color:#aaa;">Urgent? WhatsApp us on <strong style="color:#0a1a0a;">07519 355304</strong></p>
+    </div>
+  </div>
+</div>
+
+<!-- BOOKING MODAL -->
+<div class="modal-overlay" id="bookingOverlay" onclick="closeOnBookingOverlay(event)">
+  <div class="modal" id="bookingModal" style="max-width:480px;">
+    <div class="modal-header">
+      <span class="modal-title">Book your installation</span>
+      <button class="modal-close" onclick="closeBooking()">×</button>
+    </div>
+
+    <div id="bookingFormWrap" style="padding:24px;">
+      <p style="font-size:14px;font-weight:700;color:#4a6e50;line-height:1.6;margin-bottom:22px;">Already decided? Tell us your preferred charger and when you'd like it installed, and we'll get in touch to lock in your date and confirm the final price.</p>
+
+      <div style="margin-bottom:22px;">
+        <span class="iq-label">Preferred charger</span>
+        <div class="iq-options" id="bookChargerOptions">
+          <button type="button" class="iq-btn" onclick="selectBookCharger(this, 'Sync Energy Wall Charger 2 (£899)')">Sync Energy — £899</button>
+          <button type="button" class="iq-btn" onclick="selectBookCharger(this, 'Ohme ePod 7.4kW (£1,049)')">Ohme ePod — £1,049</button>
+          <button type="button" class="iq-btn" onclick="selectBookCharger(this, 'Hypervolt Home 3 Pro (£1,275)')">Hypervolt — £1,275</button>
+          <button type="button" class="iq-btn" onclick="selectBookCharger(this, 'Not sure yet')">Not sure yet</button>
+        </div>
+      </div>
+
+      <div style="margin-bottom:22px;">
+        <span class="iq-label">Preferred installation timeframe</span>
+        <div class="iq-options" id="bookTimeframeOptions">
+          <button type="button" class="iq-btn" onclick="selectBookTimeframe(this, 'ASAP — within 1 week')">ASAP — within 1 week</button>
+          <button type="button" class="iq-btn" onclick="selectBookTimeframe(this, '1–2 weeks')">1–2 weeks</button>
+          <button type="button" class="iq-btn" onclick="selectBookTimeframe(this, '2–4 weeks')">2–4 weeks</button>
+          <button type="button" class="iq-btn" onclick="selectBookTimeframe(this, 'Flexible / no rush')">Flexible / no rush</button>
+        </div>
+      </div>
+
+      <div class="contact-fields">
+        <div class="field-group"><label>Full name</label><input type="text" id="book-name" placeholder="Your name"></div>
+        <div class="field-group"><label>Email address</label><input type="email" id="book-email" placeholder="you@example.com"></div>
+        <div class="field-group"><label>Phone number</label><input type="tel" id="book-phone" placeholder="07700 000000"></div>
+        <div class="field-group"><label>Postcode</label><input type="text" id="book-postcode" placeholder="e.g. RH12 1AA"></div>
+      </div>
+
+      <div class="survey-nav" style="margin-top:20px;">
+        <button class="btn-submit" style="width:100%" onclick="submitBooking()">Request my booking</button>
+      </div>
+    </div>
+
+    <div class="survey-success" id="bookingSuccess">
+      <h3>Booking request received.</h3>
+      <p>We'll be in touch within 48 hours to confirm your installation date and final price. If it's urgent, WhatsApp us on 07519 355304.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+var currentStep = 1;
+var selectedCharger = null;
+var basePrice = 0;
+var cableAddon = 0;
+
+var chargerNames = {
+  sync: 'Sync Energy Wall Charger 2',
+  ohme: 'Ohme ePod 7.4kW',
+  hypervolt: 'Hypervolt Home 3 Pro'
+};
+
+function openSurvey(e) {
+  if (e) e.preventDefault();
+  document.getElementById('surveyOverlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeSurvey() {
+  document.getElementById('surveyOverlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+function closeOnOverlay(e) {
+  if (e.target === document.getElementById('surveyOverlay')) closeSurvey();
+}
+function goStep(n) {
+  document.getElementById('step' + currentStep).classList.remove('active');
+  currentStep = n;
+  document.getElementById('step' + n).classList.add('active');
+  document.getElementById('progressFill').style.width = (n / 5 * 100) + '%';
+  document.getElementById('surveyModal').scrollTop = 0;
+  if (n === 5) updatePriceSummary();
+}
+function selectCharger(id, price) {
+  selectedCharger = id;
+  basePrice = price;
+  document.querySelectorAll('.charger-option').forEach(function(el) { el.classList.remove('selected'); });
+  document.getElementById('co-' + id).classList.add('selected');
+  updatePrice();
+}
+function selectEV(id) {
+  document.querySelectorAll('.ev-option').forEach(function(el) { el.classList.remove('selected'); });
+  document.getElementById('ev-' + id).classList.add('selected');
+}
+function toggleIQ(btn) {
+  var group = btn.closest('div');
+  group.querySelectorAll('.iq-btn').forEach(function(b) { b.classList.remove('selected'); });
+  btn.classList.add('selected');
+}
+function updatePrice() {
+  // Get selected cable btn
+  var cableBtn = document.querySelector('#step3 [data-cable].selected');
+  cableAddon = cableBtn ? parseInt(cableBtn.dataset.cable) : 0;
+
+  var total = basePrice + cableAddon;
+  var amountEl = document.getElementById('livePriceAmount');
+  var subEl = document.getElementById('livePriceSub');
+
+  if (!basePrice) {
+    amountEl.textContent = '£—';
+    subEl.textContent = 'Select your charger in step 1';
+    return;
+  }
+
+  amountEl.textContent = '£' + total.toLocaleString('en-GB');
+
+  if (cableAddon > 0) {
+    subEl.textContent = 'Includes £' + cableAddon + ' extended cable run — confirmed after photo review';
+  } else if (cableBtn) {
+    subEl.textContent = 'Standard installation — matches website price ✓';
+  } else {
+    subEl.textContent = 'Select your cable run length below';
+  }
+}
+function updatePriceSummary() {
+  var total = basePrice + cableAddon;
+  if (!basePrice) return;
+
+  var chargerName = chargerNames[selectedCharger] || '';
+
+  // Safely update ps-charger
+  var psCharger = document.getElementById('ps-charger');
+  if (psCharger) psCharger.textContent = chargerName + ' — £' + basePrice.toLocaleString('en-GB');
+
+  // Safely update ps-total — it's a span itself, not a container
+  var psTotal = document.getElementById('ps-total');
+  if (psTotal) psTotal.textContent = '£' + total.toLocaleString('en-GB');
+
+  // Show cable row if needed
+  var cableRow = document.getElementById('ps-cable-row');
+  if (cableRow) cableRow.style.display = cableAddon > 0 ? 'flex' : 'none';
+  var psCable = document.getElementById('ps-cable');
+  if (psCable && cableAddon > 0) psCable.textContent = '+£' + cableAddon;
+}
+function markUploaded(id) {
+  setTimeout(function() {
+    var slot = document.getElementById(id);
+    if (slot) slot.classList.add('uploaded');
+  }, 300);
+}
+function submitSurvey() {
+  var formData = new FormData();
+
+  // Web3Forms access key
+  formData.append('access_key', 'c72bcd02-004f-48a7-8ea7-c82abd47b85e');
+  formData.append('subject', 'New EV Monkey Quote Request');
+  formData.append('from_name', 'EV Monkey Website');
+
+  // Charger selection
+  formData.append('Charger', selectedCharger ? chargerNames[selectedCharger] : 'Not selected');
+  formData.append('Base Price', basePrice ? '£' + basePrice : 'Not selected');
+  formData.append('Cable Addon', cableAddon ? '+£' + cableAddon : 'None');
+  formData.append('Estimated Total', basePrice ? '£' + (basePrice + cableAddon) : 'Not selected');
+
+  // EV status
+  var evEl = document.querySelector('.ev-option.selected h4');
+  formData.append('EV Status', evEl ? evEl.innerText : 'Not selected');
+
+  // Home details
+  var homeDetails = [];
+  document.querySelectorAll('.iq-btn.selected').forEach(function(btn) {
+    homeDetails.push(btn.innerText.trim());
+  });
+  formData.append('Home Details', homeDetails.join(' | '));
+
+  // Contact fields
+  var nameEl = document.querySelector('.contact-fields input[name="name"]');
+  var emailEl = document.querySelector('.contact-fields input[name="email"]');
+  var phoneEl = document.querySelector('.contact-fields input[name="phone"]');
+  var postcodeEl = document.querySelector('.contact-fields input[name="postcode"]');
+  var notesEl = document.querySelector('.contact-fields textarea[name="notes"]');
+  formData.append('name', nameEl ? nameEl.value : '');
+  formData.append('email', emailEl ? emailEl.value : '');
+  formData.append('Phone', phoneEl ? phoneEl.value : '');
+  formData.append('Postcode', postcodeEl ? postcodeEl.value : '');
+  formData.append('Notes', notesEl ? notesEl.value : '');
+
+  // Photos — temporarily disabled to test base submission
+  var cuPhoto = document.querySelector('input[name="consumer_unit_photo"]');
+  var locPhoto = document.querySelector('input[name="charger_location_photo"]');
+  formData.append('Consumer Unit Photo', cuPhoto && cuPhoto.files[0] ? cuPhoto.files[0].name : 'Not uploaded');
+  formData.append('Charger Location Photo', locPhoto && locPhoto.files[0] ? locPhoto.files[0].name : 'Not uploaded');
+
+  // Loading state
+  var submitBtn = document.querySelector('.btn-submit');
+  if (submitBtn) { submitBtn.innerText = 'Sending...'; submitBtn.disabled = true; }
+
+  fetch('https://api.web3forms.com/submit', {
+    method: 'POST',
+    body: formData
+  })
+  .then(function(r) { return r.json(); })
+  .then(function(res) {
+    if (res.success) {
+      document.querySelectorAll('.survey-step').forEach(function(s) { s.style.display = 'none'; });
+      document.getElementById('progressFill').style.width = '100%';
+      document.getElementById('surveySuccess').classList.add('show');
+      document.getElementById('surveyModal').scrollTop = 0;
+    } else {
+      console.error('Web3Forms error:', JSON.stringify(res));
+      if (submitBtn) { submitBtn.innerText = 'Submit'; submitBtn.disabled = false; }
+      alert('Something went wrong — please WhatsApp us on 07519 355304.');
+    }
+  })
+  .catch(function(err) {
+    console.error('Submission error:', err);
+    if (submitBtn) { submitBtn.innerText = 'Submit'; submitBtn.disabled = false; }
+    alert('Something went wrong — please WhatsApp us on 07519 355304.');
+  });
+}
+function toggleFaq(btn) {
+  var item = btn.closest('.faq-item');
+  var isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(function(el) { el.classList.remove('open'); });
+  if (!isOpen) item.classList.add('open');
+}
+
+// BOOKING MODAL
+var bookedCharger = '';
+var bookedTimeframe = '';
+
+function openBooking(e) {
+  if (e) e.preventDefault();
+  document.getElementById('bookingOverlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeBooking() {
+  document.getElementById('bookingOverlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+function closeOnBookingOverlay(e) {
+  if (e.target === document.getElementById('bookingOverlay')) closeBooking();
+}
+function selectBookCharger(btn, label) {
+  document.querySelectorAll('#bookChargerOptions .iq-btn').forEach(function(b) { b.classList.remove('selected'); });
+  btn.classList.add('selected');
+  bookedCharger = label;
+}
+function selectBookTimeframe(btn, label) {
+  document.querySelectorAll('#bookTimeframeOptions .iq-btn').forEach(function(b) { b.classList.remove('selected'); });
+  btn.classList.add('selected');
+  bookedTimeframe = label;
+}
+function submitBooking() {
+  var name = document.getElementById('book-name').value.trim();
+  var email = document.getElementById('book-email').value.trim();
+  var phone = document.getElementById('book-phone').value.trim();
+  var postcode = document.getElementById('book-postcode').value.trim();
+
+  if (!name || !email || !phone) {
+    alert('Please fill in your name, email and phone number so we can confirm your booking.');
+    return;
+  }
+
+  var formData = new FormData();
+  formData.append('access_key', 'c72bcd02-004f-48a7-8ea7-c82abd47b85e');
+  formData.append('subject', 'New EV Monkey Booking Request');
+  formData.append('from_name', 'EV Monkey Website');
+  formData.append('Preferred Charger', bookedCharger || 'Not selected');
+  formData.append('Preferred Timeframe', bookedTimeframe || 'Not selected');
+  formData.append('name', name);
+  formData.append('email', email);
+  formData.append('Phone', phone);
+  formData.append('Postcode', postcode);
+
+  var submitBtn = document.querySelector('#bookingFormWrap .btn-submit');
+  if (submitBtn) { submitBtn.innerText = 'Sending...'; submitBtn.disabled = true; }
+
+  fetch('https://api.web3forms.com/submit', {
+    method: 'POST',
+    body: formData
+  })
+  .then(function(r) { return r.json(); })
+  .then(function(res) {
+    if (res.success) {
+      document.getElementById('bookingFormWrap').style.display = 'none';
+      document.getElementById('bookingSuccess').classList.add('show');
+    } else {
+      console.error('Web3Forms error:', JSON.stringify(res));
+      if (submitBtn) { submitBtn.innerText = 'Request my booking'; submitBtn.disabled = false; }
+      alert('Something went wrong — please WhatsApp us on 07519 355304.');
+    }
+  })
+  .catch(function(err) {
+    console.error('Submission error:', err);
+    if (submitBtn) { submitBtn.innerText = 'Request my booking'; submitBtn.disabled = false; }
+    alert('Something went wrong — please WhatsApp us on 07519 355304.');
+  });
+}
+</script>
+
+<script>
+</script>
+<!-- WHATSAPP FLOAT -->
+<div class="whatsapp-float">
+  <a href="https://wa.me/447519355304?text=Hi%20EV%20Monkey%21%20I%27d%20like%20to%20book%20a%20home%20EV%20charger%20installation.%20Can%20you%20help?" target="_blank" onclick="gtag('event','conversion',{'send_to':'AW-18393480285/6b6dCN6-sIUdEN342MJE','value':1.0,'currency':'GBP'});" class="whatsapp-btn" aria-label="Chat on WhatsApp">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.533 5.862L.057 23.428a.5.5 0 0 0 .609.61l5.798-1.45A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.907 0-3.7-.512-5.24-1.406l-.374-.217-3.938.985.998-3.809-.24-.389A9.96 9.96 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+    WhatsApp us ⚡
+  </a>
+</div>
+<script>
+/* Survey JS */
+var sqAnswers={};
+function selectOpt(el,group,val){el.closest('div').querySelectorAll('.sq-opt').forEach(function(b){b.classList.remove('selected');});el.classList.add('selected');sqAnswers[group]=val;if(group==='parking'){document.getElementById('sq-no-parking').style.display=val==='No — street parking only'?'block':'none';}}
+function openSurvey(e,charger){if(e)e.preventDefault();sqAnswers={};document.querySelectorAll('#surveyModal .sq-opt').forEach(function(b){b.classList.remove('selected');});document.getElementById('sq-no-parking').style.display='none';document.getElementById('sq-name').value='';document.getElementById('sq-phone').value='';document.getElementById('sq-email').value='';document.getElementById('sq-postcode').value='';document.getElementById('surveyFormWrap').style.display='block';document.getElementById('surveySuccess').style.display='none';if(charger){var map={sync:'Sync Energy Wall Charger 2',ohme:'Ohme ePod 7.4kW',hypervolt:'Hypervolt Home 3 Pro'};if(map[charger]){sqAnswers['charger']=map[charger];}}document.getElementById('surveyOverlay').classList.add('open');document.body.style.overflow='hidden';}
+function closeSurvey(){document.getElementById('surveyOverlay').classList.remove('open');document.body.style.overflow='';}
+function closeSurveyOnOverlay(e){if(e.target===document.getElementById('surveyOverlay'))closeSurvey();}
+function submitSurvey(){var name=document.getElementById('sq-name').value.trim();var phone=document.getElementById('sq-phone').value.trim();var email=document.getElementById('sq-email').value.trim();var postcode=document.getElementById('sq-postcode').value.trim();if(!name||!phone||!email||!postcode){alert('Please fill in your name, phone number, email and postcode.');return;}document.getElementById('surveyFormWrap').style.display='none';document.getElementById('surveySuccess').style.display='block';var fd=new FormData();fd.append('access_key','c72bcd02-004f-48a7-8ea7-c82abd47b85e');fd.append('subject','New EV Monkey Enquiry');fd.append('from_name','EV Monkey Website');fd.append('Name',name);fd.append('Phone',phone);fd.append('Email',email);fd.append('Postcode',postcode);fd.append('Parking',sqAnswers['parking']||'Not answered');fd.append('EV Status',sqAnswers['ev']||'Not answered');fd.append('Charger',sqAnswers['charger']||'Not selected');fd.append('Source','Homepage — Find out your price');fetch('https://api.web3forms.com/submit',{method:'POST',body:fd}).catch(function(){});fetch('/.netlify/functions/send-quote',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:name,email:email,charger:sqAnswers['charger']||'',parking:sqAnswers['parking']||''})}).catch(function(){});gtag('event','conversion',{'send_to':'AW-18393480285/Cea6CKf8rYUdEN342MJE','value':1.0,'currency':'GBP'});}
+
+/* Flash sale JS */
+(function(){function showFlash(){var claimed=localStorage.getItem('evmFlashSubmitted');var dismissed=localStorage.getItem('evmFlashDismissed');var today=new Date().toDateString();if(claimed||dismissed===today)return;var el=document.getElementById('flashOverlay');if(el)el.style.display='flex';}
+window.closeFlash=function(){var el=document.getElementById('flashOverlay');if(el)el.style.display='none';localStorage.setItem('evmFlashDismissed',new Date().toDateString());};
+window.submitFlash=function(){var name=document.getElementById('flash-name').value.trim();var phone=document.getElementById('flash-phone').value.trim();var email=document.getElementById('flash-email').value.trim();if(!name||!phone||!email){alert('Please fill in all three fields.');return;}var btn=document.getElementById('flash-submit');btn.textContent='Sending...';btn.disabled=true;var fd=new FormData();fd.append('access_key','c72bcd02-004f-48a7-8ea7-c82abd47b85e');fd.append('subject','Flash Sale Lead — 13% Discount Request');fd.append('from_name','EV Monkey Flash Sale');fd.append('Name',name);fd.append('Phone',phone);fd.append('Email',email);fd.append('Source','Flash sale popup');fetch('https://api.web3forms.com/submit',{method:'POST',body:fd}).catch(function(){});gtag('event','conversion',{'send_to':'AW-18393480285/3Ff0CI7ur4UdEN342MJE','value':1.0,'currency':'GBP'});document.getElementById('flashFormWrap').style.display='none';document.getElementById('flashSuccess').style.display='block';localStorage.setItem('evmFlashSubmitted','true');};
+setTimeout(showFlash,5000);})();
+</script>
+
+<!-- FLASH SALE POPUP -->
+<div id="flashOverlay" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.7);z-index:9999;align-items:center;justify-content:center;padding:20px;">
+  <div style="background:#fff;border-radius:16px;max-width:400px;width:100%;overflow:hidden;position:relative;box-shadow:0 20px 60px rgba(0,0,0,0.4);">
+    <div style="background:#39FF14;padding:10px 20px;text-align:center;">
+      <div style="font-size:11px;font-weight:900;color:#0a1a0a;text-transform:uppercase;letter-spacing:0.12em;">⚡ Flash sale — limited time only</div>
+    </div>
+    <button onclick="closeFlash()" style="position:absolute;top:44px;right:16px;background:none;border:none;font-size:22px;cursor:pointer;color:#888;line-height:1;">×</button>
+    <div id="flashFormWrap" style="padding:24px 24px 28px;">
+      <div style="text-align:center;margin-bottom:18px;">
+        <div style="font-size:48px;font-weight:900;color:#0a1a0a;line-height:1;">13% <span style="color:#39FF14;">OFF</span></div>
+        <div style="font-size:15px;font-weight:800;color:#333;margin-top:4px;">your EV charger installation</div>
+        <div style="font-size:13px;font-weight:600;color:#888;margin-top:6px;line-height:1.5;">Pop your details in and we'll WhatsApp you today with an exclusive 13% off code.</div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:16px;">
+        <input type="text" id="flash-name" placeholder="Your full name" autocomplete="name" style="width:100%;padding:13px 15px;border:2px solid #e0e0e0;border-radius:9px;font-size:16px;font-family:inherit;font-weight:600;color:#0a1a0a;outline:none;box-sizing:border-box;">
+        <input type="tel" id="flash-phone" placeholder="Mobile number" autocomplete="tel" style="width:100%;padding:13px 15px;border:2px solid #e0e0e0;border-radius:9px;font-size:16px;font-family:inherit;font-weight:600;color:#0a1a0a;outline:none;box-sizing:border-box;">
+        <input type="email" id="flash-email" placeholder="Email address" autocomplete="email" style="width:100%;padding:13px 15px;border:2px solid #e0e0e0;border-radius:9px;font-size:16px;font-family:inherit;font-weight:600;color:#0a1a0a;outline:none;box-sizing:border-box;">
+      </div>
+      <button onclick="submitFlash()" id="flash-submit" style="width:100%;padding:15px;background:#39FF14;color:#0a1a0a;font-size:15px;font-weight:900;border:none;border-radius:10px;cursor:pointer;font-family:inherit;">Claim my 13% off ⚡</button>
+      <div style="text-align:center;margin-top:10px;"><span onclick="closeFlash()" style="font-size:12px;color:#aaa;cursor:pointer;text-decoration:underline;">No thanks, I'll pay full price</span></div>
+    </div>
+    <div id="flashSuccess" style="display:none;padding:36px 24px;text-align:center;">
+      <div style="font-size:48px;margin-bottom:12px;">✅</div>
+      <div style="font-size:20px;font-weight:900;color:#0a1a0a;margin-bottom:8px;">You're in!</div>
+      <div style="font-size:14px;font-weight:700;color:#4a6e50;line-height:1.7;margin-bottom:20px;">We'll WhatsApp you today with your exclusive 13% off code. Keep an eye on your phone!</div>
+      <button onclick="closeFlash()" style="width:100%;padding:14px;background:#39FF14;color:#0a1a0a;font-size:15px;font-weight:900;border:none;border-radius:10px;cursor:pointer;font-family:inherit;">Browse chargers</button>
+    </div>
+  </div>
+</div>
+</body>
+</html>

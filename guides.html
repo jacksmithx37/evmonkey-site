@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EV Charging Guides & Advice | EV Monkey</title>
+<meta name="description" content="Honest guides on EV charger installation, home charging, smart tariffs, grants and switching to electric. Written by specialists, not marketers.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://evmonkey.co.uk/guides.html">
+
+<!-- Open Graph -->
+<meta property="og:title" content="EV Charging Guides & Advice | EV Monkey">
+<meta property="og:description" content="Honest guides on EV charger installation, home charging, smart tariffs, grants and switching to electric. Written by specialists, not marketers.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://evmonkey.co.uk/guides.html">
+<meta property="og:image" content="https://evmonkey.co.uk/og-image.jpg">
+<meta property="og:site_name" content="EV Monkey">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="EV Charging Guides & Advice | EV Monkey">
+<meta name="twitter:description" content="Honest guides on EV charger installation, home charging, smart tariffs, grants and switching to electric. Written by specialists, not marketers.">
+<meta name="twitter:image" content="https://evmonkey.co.uk/og-image.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ElectricalContractor",
+  "name": "EV Monkey",
+  "description": "OZEV approved EV charger installation specialist serving West Sussex, East Sussex, Surrey and the wider South East.",
+  "url": "https://evmonkey.co.uk",
+  "telephone": "+441234567890",
+  "areaServed": ["West Sussex", "East Sussex", "Surrey", "Kent", "South London"],
+  "priceRange": "££",
+  "knowsAbout": ["EV charger installation", "Electric vehicle charging points", "OZEV grant applications", "NICEIC electrical certification"],
+  "hasCredential": ["OZEV Approved Installer", "NICEIC Registered"],
+  "sameAs": []
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+
+  :root {
+    --neon: #39FF14;
+    --mint: #4ADE80;
+    --forest: #1A4D2E;
+    --deep: #1E3330;
+    --black: #0A1A0A;
+    --offwhite: #F4F8F5;
+    --white: #ffffff;
+    --r: 16px;
+    --rs: 10px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Nunito', Arial, sans-serif;
+    background: var(--offwhite);
+    color: var(--black);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* NAV */
+  nav {
+    background: var(--deep);
+    position: sticky; top: 0; z-index: 100;
+    height: 62px;
+    padding: 0 20px;
+    display: flex; align-items: center; justify-content: space-between;
+    box-shadow: 0 2px 20px rgba(0,0,0,.4);
+  }
+  .nav-logo { display: flex; align-items: center; gap: 9px; text-decoration: none; }
+  .nav-mascot { width: 32px; height: 32px; flex-shrink: 0; }
+  .nav-mascot img { width: 100%; height: 100%; object-fit: contain; }
+  .nav-wordmark { display: flex; flex-direction: column; line-height: 1; }
+  .nav-wordmark b { font-size: 16px; font-weight: 900; color: #fff; letter-spacing: .04em; }
+  .nav-wordmark b em { color: var(--neon); font-style: normal; }
+  .nav-wordmark span { font-size: 9px; font-weight: 700; color: var(--mint); letter-spacing: .07em; }
+
+  /* Desktop nav links */
+  .nav-links {
+    display: none;
+    align-items: center;
+    gap: 4px;
+  }
+  .nav-links a {
+    color: rgba(255,255,255,.75);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 800;
+    padding: 7px 12px;
+    border-radius: 8px;
+    transition: color .15s, background .15s;
+    white-space: nowrap;
+  }
+  .nav-links a:hover { color: #fff; background: rgba(255,255,255,.08); }
+  .nav-links a.active { color: var(--neon); }
+  .nav-right { display: flex; align-items: center; gap: 10px; }
+  .nav-cta {
+    background: var(--neon); color: var(--black); font-weight: 900; font-size: 13px;
+    padding: 10px 16px; border-radius: 8px; text-decoration: none; white-space: nowrap;
+    cursor: pointer; border: none; display: inline-flex; align-items: center; gap: 6px;
+  }
+
+  /* Hamburger */
+  .hamburger {
+    width: 36px; height: 36px; background: rgba(255,255,255,.08);
+    border: none; border-radius: 8px; cursor: pointer;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px;
+  }
+  .hamburger span {
+    display: block; width: 18px; height: 2px;
+    background: #fff; border-radius: 2px;
+    transition: transform .25s, opacity .25s;
+  }
+  .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .hamburger.open span:nth-child(2) { opacity: 0; }
+  .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+  /* Mobile drawer */
+  .mobile-menu {
+    display: none;
+    position: fixed;
+    top: 62px; left: 0; right: 0; bottom: 0;
+    background: var(--deep);
+    z-index: 99;
+    flex-direction: column;
+    padding: 24px 22px;
+    gap: 4px;
+    overflow-y: auto;
+  }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 900;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .mobile-menu a:last-child { border-bottom: none; }
+  .mobile-menu a.active { color: var(--neon); }
+  .mobile-menu a span { font-size: 18px; opacity: .4; }
+  .mobile-menu-cta {
+    margin-top: 24px;
+    background: var(--neon); color: var(--black);
+    font-weight: 900; font-size: 16px;
+    padding: 16px 24px; border-radius: var(--rs);
+    text-align: center; text-decoration: none;
+    display: block;
+  }
+
+  @media (min-width: 768px) {
+    .nav-links { display: flex; }
+    .hamburger { display: none; }
+  }
+
+  /* FOOTER */
+  footer { background: var(--black); padding: 36px 20px 24px; }
+  .footer-logo { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+  .footer-mascot { width: 36px; height: 36px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+  .footer-mascot img { width: 100%; height: 100%; object-fit: contain; }
+  .footer-logo-text { font-size: 16px; font-weight: 900; color: #fff; letter-spacing: .04em; }
+  .footer-logo-text em { color: var(--neon); font-style: normal; }
+  .footer-sub { font-size: 12px; font-weight: 700; color: rgba(255,255,255,.45); margin-bottom: 18px; line-height: 1.55; }
+  .trust-badges { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; margin: 4px 0 22px; }
+  .trust-badge { background: #fff; border-radius: 10px; padding: 9px 16px; display: flex; align-items: center; justify-content: center; height: 30px; box-shadow: 0 3px 10px rgba(0,0,0,.18); }
+  .trust-badge img { height: 22px; width: auto; display: block; }
+  .trust-badge-google span { font-size: 13px; font-weight: 800; color: #3c4043; margin-left: 7px; white-space: nowrap; }
+  .footer-creds { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+  .footer-cred { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.1); border-radius: 6px; padding: 6px 10px; font-size: 11px; font-weight: 800; color: rgba(255,255,255,.55); letter-spacing: .04em; }
+  .footer-links { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 18px; }
+  .footer-links a { font-size: 12px; font-weight: 700; color: rgba(255,255,255,.4); text-decoration: none; }
+  .footer-signoff { font-size: 12px; font-weight: 700; color: rgba(255,255,255,.25); border-top: 1px solid rgba(255,255,255,.07); padding-top: 18px; }
+  .footer-signoff em { color: var(--mint); font-style: normal; }
+
+  /* SHARED SECTION STYLES */
+  section { padding: 52px 20px; }
+  .s-label { font-size: 11px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--forest); margin-bottom: 8px; }
+  .s-title { font-size: clamp(26px, 6vw, 40px); font-weight: 900; line-height: 1.1; margin-bottom: 12px; letter-spacing: -.01em; }
+  .s-body { font-size: 14px; font-weight: 700; color: #3a5a3f; margin-bottom: 28px; line-height: 1.6; }
+  .btn-primary {
+    display: inline-block; background: var(--neon); color: var(--black);
+    font-weight: 900; font-size: 15px; padding: 14px 24px;
+    border-radius: var(--rs); text-decoration: none; text-align: center;
+    box-shadow: 0 4px 24px rgba(57,255,20,.25);
+  }
+  .btn-outline {
+    display: inline-block; background: transparent; color: var(--deep);
+    font-weight: 800; font-size: 14px; padding: 13px 22px;
+    border-radius: var(--rs); text-decoration: none; text-align: center;
+    border: 2px solid var(--forest);
+  }
+  @media (min-width: 600px) { section { padding: 64px 32px; } }
+
+
+.page-hero { background: var(--deep); padding: 52px 22px 48px; }
+.page-hero .s-label { color: var(--mint); }
+.page-hero .s-title { color: #fff; }
+.page-hero .s-body { color: rgba(255,255,255,.65); margin-bottom: 0; }
+
+/* CATEGORY FILTERS */
+.filter-bar {
+  background: var(--white); padding: 20px 22px; border-bottom: 1px solid rgba(0,0,0,.07);
+  display: flex; gap: 8px; flex-wrap: wrap;
+}
+.filter-btn {
+  border: 2px solid rgba(0,0,0,.12); border-radius: 999px;
+  background: none; font-family: inherit; font-size: 12px; font-weight: 800;
+  color: var(--black); padding: 7px 14px; cursor: pointer;
+  transition: border-color .15s, background .15s;
+}
+.filter-btn.active { border-color: var(--neon); background: rgba(57,255,20,.07); color: var(--forest); }
+
+/* ARTICLE GRID */
+.guides-section { background: var(--offwhite); }
+.guides-grid {
+  display: grid; grid-template-columns: 1fr;
+  gap: 20px; max-width: 1000px; margin: 0 auto;
+}
+.guide-card {
+  background: var(--white); border-radius: var(--r);
+  overflow: hidden; border: 1px solid rgba(0,0,0,.06);
+  transition: box-shadow .2s, transform .2s;
+  text-decoration: none; color: inherit; display: block;
+}
+.guide-card:hover { box-shadow: 0 8px 32px rgba(0,0,0,.1); transform: translateY(-2px); }
+.guide-card-img {
+  height: 160px; background: var(--deep);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 52px; position: relative;
+}
+.guide-category {
+  position: absolute; top: 14px; left: 14px;
+  background: var(--neon); color: var(--black);
+  font-size: 10px; font-weight: 900; letter-spacing: .08em;
+  text-transform: uppercase; padding: 4px 10px; border-radius: 999px;
+}
+.guide-card-body { padding: 20px 18px; }
+.guide-card-body h3 { font-size: 17px; font-weight: 900; margin-bottom: 8px; line-height: 1.3; }
+.guide-card-body p { font-size: 13px; font-weight: 700; color: #5a7a5e; line-height: 1.6; margin-bottom: 14px; }
+.guide-meta { display: flex; align-items: center; gap: 14px; }
+.guide-read-time { font-size: 11px; font-weight: 800; color: #8aaa8e; }
+.guide-link { font-size: 12px; font-weight: 900; color: var(--forest); text-decoration: none; margin-left: auto; }
+
+/* COMING SOON PLACEHOLDER */
+.placeholder-card {
+  background: var(--white); border-radius: var(--r);
+  border: 2px dashed rgba(0,0,0,.12);
+  padding: 40px 24px; text-align: center;
+  display: flex; flex-direction: column; align-items: center; gap: 10px;
+}
+.placeholder-card .ph-icon { font-size: 36px; opacity: .3; }
+.placeholder-card h3 { font-size: 15px; font-weight: 900; color: rgba(0,0,0,.3); }
+.placeholder-card p { font-size: 12px; font-weight: 700; color: rgba(0,0,0,.2); }
+
+/* NEWSLETTER */
+.newsletter-section { background: var(--deep); padding: 52px 22px; text-align: center; }
+.newsletter-section .s-label { color: var(--mint); }
+.newsletter-section .s-title { color: #fff; }
+.newsletter-section p { font-size: 14px; font-weight: 700; color: rgba(255,255,255,.6); margin-bottom: 24px; }
+.email-form { display: flex; gap: 10px; max-width: 420px; margin: 0 auto; flex-wrap: wrap; }
+.email-form input {
+  flex: 1; min-width: 200px; border: none; border-radius: var(--rs);
+  padding: 14px 16px; font-family: inherit; font-size: 14px; font-weight: 700;
+  color: var(--black); outline: none;
+}
+.email-form button {
+  background: var(--neon); color: var(--black); border: none;
+  border-radius: var(--rs); padding: 14px 20px;
+  font-family: inherit; font-size: 14px; font-weight: 900; cursor: pointer; white-space: nowrap;
+}
+
+@media(min-width: 600px) {
+  .guides-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media(min-width: 900px) {
+  .guides-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+  /* WHATSAPP BUTTON */
+  .whatsapp-btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: #25D366; color: #fff;
+    font-family: 'Nunito', Arial, sans-serif;
+    font-weight: 900; font-size: 14px;
+    padding: 12px 20px; border-radius: 999px;
+    text-decoration: none; white-space: nowrap;
+    box-shadow: 0 4px 16px rgba(37,211,102,.3);
+    transition: transform .15s, box-shadow .15s;
+  }
+  .whatsapp-btn:active { transform: scale(.97); }
+  .whatsapp-btn svg { flex-shrink: 0; }
+
+  /* STICKY WHATSAPP (mobile) */
+  .whatsapp-float {
+    position: fixed; bottom: 88px; right: 16px; z-index: 300;
+    display: flex;
+  }
+  .whatsapp-float .whatsapp-btn {
+    box-shadow: 0 4px 20px rgba(37,211,102,.45);
+    font-size: 13px; padding: 11px 18px;
+  }
+  @media(min-width:900px) {
+    .whatsapp-float { bottom: 24px; }
+  }
+
+
+  /* FOOTER - centered consistently (matches homepage / other pages) */
+  footer { text-align: center; }
+  .footer-logo { justify-content: center; }
+  .footer-creds { justify-content: center; }
+  .footer-links { justify-content: center; }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PD1Y5LEYR2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PD1Y5LEYR2');
+  gtag('config', 'AW-18393480285');
+  function gtagReportConversion(sendTo, url) {
+    var callback = function () {
+      if (typeof(url) != 'undefined') {
+        window.location = url;
+      }
+    };
+    gtag('event', 'conversion', {
+        'send_to': sendTo,
+        'value': 1.0,
+        'currency': 'GBP',
+        'event_callback': callback
+    });
+    return false;
+  }
+</script>
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="index.html">
+    <div class="nav-mascot"><img src="images/asset-756c72f34ef3.png" alt="EV Monkey"></div>
+    <span class="nav-wordmark"><b>EV<em>Monkey</em></b></span>
+  </a>
+  <div class="nav-links">
+    <a href="index.html" class="">Home</a>
+    <a href="petrol-vs-ev.html" class="">Petrol vs EV</a>
+    <a href="pricing.html" class="">Pricing</a>
+    <a href="guides.html" class="active">Guides</a>
+    <a href="contact.html" id="nav-contact">Contact</a>
+    <a href="commercial.html" class="">Commercial</a>
+  </div>
+  <div class="nav-right">
+    <a class="nav-cta" href="tel:+447519355304" onclick="return gtagReportConversion('AW-18393480285/HHl0CNGNt4UdEN342MJE', 'tel:+447519355304')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px;flex-shrink:0;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>07519 355304</a>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" class=""><span>Home</span><span>›</span></a>
+    <a href="petrol-vs-ev.html" class=""><span>Petrol vs EV</span><span>›</span></a>
+    <a href="pricing.html" class=""><span>Pricing</span><span>›</span></a>
+    <a href="guides.html" class="active"><span>Guides</span><span>›</span></a>
+    <a href="contact.html">Contact</a>
+    <a href="commercial.html" class=""><span>Commercial</span><span>›</span></a>
+  <a class="mobile-menu-cta" href="index.html#survey">See your price</a>
+</div>
+
+<section class="page-hero">
+  <div class="s-label">Knowledge base</div>
+  <h1 class="s-title">Guides & advice.</h1>
+  <p class="s-body">Straight-talking guides on everything EV charging — from choosing a charger to making the most of smart tariffs.</p>
+</section>
+
+<div class="filter-bar">
+  <button class="filter-btn active" onclick="filterGuides('all', this)">All guides</button>
+  <button class="filter-btn" onclick="filterGuides('negatives', this)">Honest answers</button>
+  <button class="filter-btn" onclick="filterGuides('costs', this)">Running costs</button>
+  <button class="filter-btn" onclick="filterGuides('charging', this)">Home charging</button>
+  <button class="filter-btn" onclick="filterGuides('switching', this)">Switching to EV</button>
+  <button class="filter-btn" onclick="filterGuides('grants', this)">Grants & costs</button>
+  <button class="filter-btn" onclick="filterGuides('chargers', this)">Chargers</button>
+</div>
+
+<section class="guides-section">
+  <div class="guides-grid" id="guidesGrid">
+
+    <a class="guide-card" href="guide-downsides-of-switching-to-ev.html" data-cat="negatives">
+      <div class="guide-card-img" style="background:#1A2A1A">
+        <span>😬</span>
+        <span class="guide-category">Honest answers</span>
+      </div>
+      <div class="guide-card-body">
+        <h3>What are the downsides of switching to an electric car? The honest answer.</h3>
+        <p>Higher purchase price, public charging frustrations, range anxiety. We cover the real negatives — not just the marketing spin — so you can make an informed decision.</p>
+        <div class="guide-meta"><span class="guide-read-time">⏱ 6 min read</span><span class="guide-link">Read guide →</span></div>
+      </div>
+    </a>
+
+    <a class="guide-card" href="#" data-cat="charging">
+      <div class="guide-card-img" style="background:#0A1A0A">
+        <span>🔌</span>
+        <span class="guide-category">Home charging</span>
+      </div>
+      <div class="guide-card-body">
+        <h3>Do I need a home charger installed when I get an electric car?</h3>
+        <p>Short answer: no, it's not legally required. Long answer: here's why almost everyone who can get one, should — and what happens if you rely on a 3-pin plug.</p>
+        <div class="guide-meta"><span class="guide-read-time">⏱ 5 min read</span><span class="guide-link">Read guide →</span></div>
+      </div>
+    </a>
+
+    <a class="guide-card" href="guide-ev-public-charging-cost.html" data-cat="costs">
+      <div class="guide-card-img" style="background:#1E3330">
+        <span>⛽</span>
+        <span class="guide-category">Running costs</span>
+      </div>
+      <div class="guide-card-body">
+        <h3>How much does it cost to charge an electric car at a public charger?</h3>
+        <p>Public rapid chargers can cost 70–80p/kWh — more expensive than petrol per mile. Here's when it makes sense, when to avoid it, and how home charging changes the maths completely.</p>
+        <div class="guide-meta"><span class="guide-read-time">⏱ 4 min read</span><span class="guide-link">Read guide →</span></div>
+      </div>
+    </a>
+
+    <a class="guide-card" href="guide-how-long-does-ev-charger-installation-take.html" data-cat="charging">
+      <div class="guide-card-img" style="background:#1E3330">
+        <span>⏱</span>
+        <span class="guide-category">Switching to EV</span>
+      </div>
+      <div class="guide-card-body">
+        <h3>How much do you actually save switching from petrol to electric? Real numbers.</h3>
+        <p>We run the numbers for a typical South East driver doing 10,000 miles a year. Fuel, servicing, tax — what actually changes and by how much.</p>
+        <div class="guide-meta"><span class="guide-read-time">⏱ 5 min read</span><span class="guide-link">Read guide →</span></div>
+      </div>
+    </a>
+
+    <a class="guide-card" href="#" data-cat="charging">
+      <div class="guide-card-img" style="background:#1A4D2E">
+        <span>🏠</span>
+        <span class="guide-category">Home charging</span>
+      </div>
+      <div class="guide-card-body">
+        <h3>Can I charge my electric car from a normal plug socket?</h3>
+        <p>Yes — but here's exactly why it's a bad idea for daily use, how long it actually takes, and what a dedicated charger does differently.</p>
+        <div class="guide-meta"><span class="guide-read-time">⏱ 4 min read</span><span class="guide-link">Read guide →</span></div>
+      </div>
+    </a>
+
+    <a class="guide-card" href="guide-will-my-electricity-bill-go-up-with-an-ev.html" data-cat="costs">
+      <div class="guide-card-img" style="background:#0A2A0A">
+        <span>📈</span>
+        <span class="guide-category">Running costs</span>
+      </div>
+      <div class="guide-card-body">
+        <h3>Will my electricity bill go up a lot if I switch to an electric car?</h3>
+        <p>It depends almost entirely on your tariff. On a standard rate: yes. On a smart EV tariff: less than you'd think. Here's what the numbers actually look like.</p>
+        <div class="guide-meta"><span class="guide-read-time">⏱ 5 min read</span><span class="guide-link">Read guide →</span></div>
+      </div>
+    </a>
+
+    <a class="guide-card" href="#" data-cat="grants">
+      <div class="guide-card-img" style="background:#1E3330">
+        <span>🛡️</span>
+        <span class="guide-category">Grants & costs</span>
+      </div>
+      <div class="guide-card-body">
+        <h3>The OZEV EV charger grant in 2025 — who still qualifies and how to apply</h3>
+        <p>The rules have tightened significantly. Most homeowners no longer qualify — but renters and social housing tenants still can. Here's the current picture.</p>
+        <div class="guide-meta"><span class="guide-read-time">⏱ 5 min read</span><span class="guide-link">Read guide →</span></div>
+      </div>
+    </a>
+
+    <a class="guide-card" href="guide-best-home-ev-charger-uk-2026.html" data-cat="chargers">
+      <div class="guide-card-img" style="background:#0A1A0A">
+        <span>⚡</span>
+        <span class="guide-category">Chargers</span>
+      </div>
+      <div class="guide-card-body">
+        <h3>What is the best home EV charger for a UK home in 2026?</h3>
+        <p>Tethered means the cable's permanently attached. Untethered means you plug in your own. Both have pros and cons depending on your car, household and parking situation.</p>
+        <div class="guide-meta"><span class="guide-read-time">⏱ 4 min read</span><span class="guide-link">Read guide →</span></div>
+      </div>
+    </a>
+
+    <a class="guide-card" href="guide-how-far-can-an-electric-car-go.html" data-cat="switching">
+      <div class="guide-card-img" style="background:#2D3A27">
+        <span>🔋</span>
+        <span class="guide-category">Switching to EV</span>
+      </div>
+      <div class="guide-card-body">
+        <h3>How far can an electric car actually go on a full charge? Range anxiety explained.</h3>
+        <p>Manufacturer range figures are rarely what you get in real life. Here's how to read the numbers, what affects range, and whether range anxiety is a real problem for most drivers.</p>
+        <div class="guide-meta"><span class="guide-read-time">⏱ 6 min read</span><span class="guide-link">Read guide →</span></div>
+      </div>
+    </a>
+
+    <a class="guide-card" href="guide-do-i-need-a-home-ev-charger.html" data-cat="charging">
+      <div class="guide-card-img" style="background:#1A3A2E">
+        <span>🏠</span>
+        <span class="guide-category">Home charging</span>
+      </div>
+      <div class="guide-card-body">
+        <h3>Smart EV tariffs explained — how to charge your car for as little as 7p/kWh</h3>
+        <p>Octopus Go, EDF GoElectric, British Gas Electric Driver. What smart tariffs are, how they work, and which is best for home EV charging in the South East.</p>
+        <div class="guide-meta"><span class="guide-read-time">⏱ 5 min read</span><span class="guide-link">Read guide →</span></div>
+      </div>
+    </a>
+
+    <a class="guide-card" href="guide-workplace-ev-charging-uk.html" data-cat="switching">
+      <div class="guide-card-img" style="background:#1A3A2A">
+        <span>🏢</span>
+        <span class="guide-category">Commercial & workplace</span>
+      </div>
+      <div class="guide-card-body">
+        <h3>Workplace EV charging — tax benefits, grants and why it's worth installing</h3>
+        <p>It's harder — but not always impossible. Here's the current state of on-street charging, shared parking solutions, and what's changing in the next few years.</p>
+        <div class="guide-meta"><span class="guide-read-time">⏱ 5 min read</span><span class="guide-link">Read guide →</span></div>
+      </div>
+    </a>
+
+    <a class="guide-card" href="#" data-cat="grants">
+      <div class="guide-card-img" style="background:#2A1A0A">
+        <span>🏘️</span>
+        <span class="guide-category">Grants & costs</span>
+      </div>
+      <div class="guide-card-body">
+        <h3>EV chargers for renters — your rights, the grant, and how to get landlord approval</h3>
+        <p>You don't need to own your home to get a home charger. Here's what you're entitled to as a tenant, which grant applies, and a template for asking your landlord.</p>
+        <div class="guide-meta"><span class="guide-read-time">⏱ 5 min read</span><span class="guide-link">Read guide →</span></div>
+      </div>
+    </a>
+
+  </div>
+  </section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter-section">
+  <div class="s-label">Stay in the loop</div>
+  <h2 class="s-title" style="color:#fff">New guides, straight to your inbox.</h2>
+  <p>No spam. Just useful stuff about EVs, home charging, and money-saving tips — roughly once a month.</p>
+  <div class="email-form">
+    <input type="email" placeholder="your@email.com">
+    <button type="button">Subscribe</button>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">
+    <div class="footer-mascot"><img src="images/asset-756c72f34ef3.png" alt="EV Monkey"></div>
+    <span class="footer-logo-text">EV<em>Monkey</em></span>
+  </div>
+  <p class="footer-sub">One-Stop-Shop for EV Chargers — No Monkey Business.<br>Based in West Sussex. OZEV Approved. NICEIC Registered.</p>
+  <div class="trust-badges">
+    <div class="trust-badge"><img src="images/asset-f974d4b0990b.png" alt="NICEIC Approved Contractor"></div>
+    <div class="trust-badge"><img src="images/asset-05dcabab9f4a.png" alt="Checkatrade Approved Member"></div>
+    <div class="trust-badge trust-badge-google"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="width:20px;height:20px;flex-shrink:0;">
+          <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+          <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+          <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
+          <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+        </svg><span>5.0 on Google</span></div>
+  </div>
+  <div class="footer-creds">
+    <span class="footer-cred">🛡️ OZEV Approved</span>
+    <span class="footer-cred">🔧 2 Year Guarantee</span>
+    <span class="footer-cred">💰 Fixed Prices</span>
+  </div>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="petrol-vs-ev.html">Petrol vs EV</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="guides.html">Guides</a>
+    <a href="contact.html">Contact</a>
+    <a href="commercial.html">Commercial</a>
+    <a href="#">Privacy</a>
+  </div>
+  <div class="footer-links" style="margin-top:8px;">
+    <span style="font-size:11px;font-weight:800;color:rgba(255,255,255,.3);letter-spacing:.08em;text-transform:uppercase;">Areas we serve</span>
+    <a href="ev-charger-installation-west-sussex.html">West Sussex</a>
+    <a href="ev-charger-installation-east-sussex.html">East Sussex</a>
+    <a href="ev-charger-installation-surrey.html">Surrey</a>
+  </div>
+  <p class="footer-signoff">© 2026 EV Monkey · West Sussex · South East · <em>No monkey business.</em><br>
+  <span style="font-size:12px;color:rgba(255,255,255,.5);font-weight:600;">EV Monkey is a trading name of ENRG Electrical Group Ltd · Company No. 16380762</span></p>
+</footer>
+<script>
+function toggleMenu() {
+  const h = document.getElementById('hamburger');
+  const m = document.getElementById('mobileMenu');
+  h.classList.toggle('open');
+  m.classList.toggle('open');
+  document.body.style.overflow = m.classList.contains('open') ? 'hidden' : '';
+}
+</script>
+
+<script>
+function filterGuides(cat, btn) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.guide-card, .placeholder-card').forEach(card => {
+    if (cat === 'all' || card.dataset.cat === cat) {
+      card.style.display = '';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+}
+</script>
+<!-- WHATSAPP FLOAT -->
+<div class="whatsapp-float">
+  <a href="https://wa.me/447519355304?text=Hi%20EV%20Monkey%21%20I%27d%20like%20to%20book%20a%20home%20EV%20charger%20installation.%20Can%20you%20help?" target="_blank" onclick="gtag('event','conversion',{'send_to':'AW-18393480285/6b6dCN6-sIUdEN342MJE','value':1.0,'currency':'GBP'});" class="whatsapp-btn" aria-label="Chat on WhatsApp">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.533 5.862L.057 23.428a.5.5 0 0 0 .609.61l5.798-1.45A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.907 0-3.7-.512-5.24-1.406l-.374-.217-3.938.985.998-3.809-.24-.389A9.96 9.96 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+    WhatsApp us ⚡
+  </a>
+</div>
+</body>
+</html>

@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact EV Monkey | Home EV Charger Installation South East</title>
+<meta name="description" content="Get in touch with EV Monkey — the South East's dedicated EV charger installation specialist. WhatsApp, email or fill in our contact form.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://evmonkey.co.uk/contact.html">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+
+  :root {
+    --neon: #39FF14;
+    --mint: #4ADE80;
+    --forest: #1A4D2E;
+    --deep: #1E3330;
+    --black: #0A1A0A;
+    --offwhite: #F4F8F5;
+    --white: #ffffff;
+    --r: 16px;
+    --rs: 10px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Nunito', Arial, sans-serif;
+    background: var(--offwhite);
+    color: var(--black);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* NAV */
+  nav {
+    background: var(--deep);
+    position: sticky; top: 0; z-index: 100;
+    height: 62px;
+    padding: 0 20px;
+    display: flex; align-items: center; justify-content: space-between;
+    box-shadow: 0 2px 20px rgba(0,0,0,.4);
+  }
+  .nav-logo { display: flex; align-items: center; gap: 9px; text-decoration: none; }
+  .nav-mascot { width: 32px; height: 32px; flex-shrink: 0; }
+  .nav-mascot img { width: 100%; height: 100%; object-fit: contain; }
+  .nav-wordmark { display: flex; flex-direction: column; line-height: 1; }
+  .nav-wordmark b { font-size: 16px; font-weight: 900; color: #fff; letter-spacing: .04em; }
+  .nav-wordmark b em { color: var(--neon); font-style: normal; }
+  .nav-wordmark span { font-size: 9px; font-weight: 700; color: var(--mint); letter-spacing: .07em; }
+
+  /* Desktop nav links */
+  .nav-links {
+    display: none;
+    align-items: center;
+    gap: 4px;
+  }
+  .nav-links a {
+    color: rgba(255,255,255,.75);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 800;
+    padding: 7px 12px;
+    border-radius: 8px;
+    transition: color .15s, background .15s;
+    white-space: nowrap;
+  }
+  .nav-links a:hover { color: #fff; background: rgba(255,255,255,.08); }
+  .nav-links a.active { color: var(--neon); }
+  .nav-right { display: flex; align-items: center; gap: 10px; }
+  .nav-cta {
+    background: var(--neon); color: var(--black); font-weight: 900; font-size: 13px;
+    padding: 10px 16px; border-radius: 8px; text-decoration: none; white-space: nowrap;
+    cursor: pointer; border: none; display: inline-flex; align-items: center; gap: 6px;
+  }
+
+  /* Hamburger */
+  .hamburger {
+    width: 36px; height: 36px; background: rgba(255,255,255,.08);
+    border: none; border-radius: 8px; cursor: pointer;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px;
+  }
+  .hamburger span {
+    display: block; width: 18px; height: 2px;
+    background: #fff; border-radius: 2px;
+    transition: transform .25s, opacity .25s;
+  }
+  .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .hamburger.open span:nth-child(2) { opacity: 0; }
+  .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+  /* Mobile drawer */
+  .mobile-menu {
+    display: none;
+    position: fixed;
+    top: 62px; left: 0; right: 0; bottom: 0;
+    background: var(--deep);
+    z-index: 99;
+    flex-direction: column;
+    padding: 24px 22px;
+    gap: 4px;
+    overflow-y: auto;
+  }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a {
+    color: rgba(255,255,255,.8);
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 900;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .mobile-menu a:last-child { border-bottom: none; }
+  .mobile-menu a.active { color: var(--neon); }
+  .mobile-menu a span { font-size: 18px; opacity: .4; }
+  .mobile-menu-cta {
+    margin-top: 24px;
+    background: var(--neon); color: var(--black);
+    font-weight: 900; font-size: 16px;
+    padding: 16px 24px; border-radius: var(--rs);
+    text-align: center; text-decoration: none;
+    display: block;
+  }
+
+  @media (min-width: 768px) {
+    .nav-links { display: flex; }
+    .hamburger { display: none; }
+  }
+
+  /* FOOTER */
+  footer { background: var(--black); padding: 36px 20px 24px; }
+  .footer-logo { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+  .footer-mascot { width: 36px; height: 36px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+  .footer-mascot img { width: 100%; height: 100%; object-fit: contain; }
+  .footer-logo-text { font-size: 16px; font-weight: 900; color: #fff; letter-spacing: .04em; }
+  .footer-logo-text em { color: var(--neon); font-style: normal; }
+  .footer-sub { font-size: 12px; font-weight: 700; color: rgba(255,255,255,.45); margin-bottom: 18px; line-height: 1.55; }
+  .trust-badges { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; margin: 4px 0 22px; }
+  .trust-badge { background: #fff; border-radius: 10px; padding: 9px 16px; display: flex; align-items: center; justify-content: center; height: 30px; box-shadow: 0 3px 10px rgba(0,0,0,.18); }
+  .trust-badge img { height: 22px; width: auto; display: block; }
+  .trust-badge-google span { font-size: 13px; font-weight: 800; color: #3c4043; margin-left: 7px; white-space: nowrap; }
+  .footer-creds { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+  .footer-cred { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.1); border-radius: 6px; padding: 6px 10px; font-size: 11px; font-weight: 800; color: rgba(255,255,255,.55); letter-spacing: .04em; }
+  .footer-links { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 18px; }
+  .footer-links a { font-size: 12px; font-weight: 700; color: rgba(255,255,255,.4); text-decoration: none; }
+  .footer-signoff { font-size: 12px; font-weight: 700; color: rgba(255,255,255,.25); border-top: 1px solid rgba(255,255,255,.07); padding-top: 18px; }
+  .footer-signoff em { color: var(--mint); font-style: normal; }
+
+  /* SHARED SECTION STYLES */
+  section { padding: 52px 20px; }
+  .s-label { font-size: 11px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--forest); margin-bottom: 8px; }
+  .s-title { font-size: clamp(26px, 6vw, 40px); font-weight: 900; line-height: 1.1; margin-bottom: 12px; letter-spacing: -.01em; }
+  .s-body { font-size: 14px; font-weight: 700; color: #3a5a3f; margin-bottom: 28px; line-height: 1.6; }
+  .btn-primary {
+    display: inline-block; background: var(--neon); color: var(--black);
+    font-weight: 900; font-size: 15px; padding: 14px 24px;
+    border-radius: var(--rs); text-decoration: none; text-align: center;
+    box-shadow: 0 4px 24px rgba(57,255,20,.25);
+  }
+  .btn-outline {
+    display: inline-block; background: transparent; color: var(--deep);
+    font-weight: 800; font-size: 14px; padding: 13px 22px;
+    border-radius: var(--rs); text-decoration: none; text-align: center;
+    border: 2px solid var(--forest);
+  }
+  @media (min-width: 600px) { section { padding: 64px 32px; } }
+
+
+  .whatsapp-btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: #25D366; color: #fff;
+    font-family: 'Nunito', Arial, sans-serif;
+    font-weight: 900; font-size: 14px;
+    padding: 12px 20px; border-radius: 999px;
+    text-decoration: none; white-space: nowrap;
+    box-shadow: 0 4px 16px rgba(37,211,102,.3);
+  }
+  .whatsapp-float { position: fixed; bottom: 24px; right: 16px; z-index: 300; }
+
+
+  .page-hero { background: var(--deep); padding: 52px 22px 48px; text-align: center; }
+  .page-hero .s-label { color: var(--mint); }
+  .page-hero .s-title { color: #fff; }
+  .page-hero .s-body { color: rgba(255,255,255,.65); margin-bottom: 0; }
+
+  /* CONTACT OPTIONS */
+  .contact-section { background: var(--white); }
+  .contact-grid {
+    display: grid; grid-template-columns: 1fr;
+    gap: 16px; max-width: 640px; margin: 0 auto 40px;
+  }
+
+  .contact-card {
+    border-radius: var(--r); padding: 28px 24px;
+    display: flex; flex-direction: column; align-items: center;
+    text-align: center; gap: 14px;
+    border: 2px solid rgba(0,0,0,.08);
+    background: var(--white);
+  }
+  .contact-card.wa { border-color: #25D366; background: #f0fdf4; }
+  .contact-card.email { border-color: rgba(0,0,0,.1); }
+  .contact-card.phone { border-color: var(--neon); background: rgba(57,255,20,.04); }
+
+  .contact-card-icon {
+    width: 56px; height: 56px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 24px; flex-shrink: 0;
+  }
+  .contact-card.wa .contact-card-icon { background: #25D366; }
+  .contact-card.email .contact-card-icon { background: var(--deep); }
+  .contact-card.phone .contact-card-icon { background: var(--neon); }
+
+  .contact-card h3 { font-size: 18px; font-weight: 900; margin: 0; }
+  .contact-card p { font-size: 13px; font-weight: 700; color: #5a7a5e; margin: 0; line-height: 1.6; }
+  .contact-card .contact-detail {
+    font-size: 16px; font-weight: 900; color: var(--black);
+    text-decoration: none; letter-spacing: .01em;
+  }
+  .contact-card.wa .contact-detail { color: #1a7a3a; }
+
+  .wa-cta {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: #25D366; color: #fff;
+    font-family: 'Nunito', Arial, sans-serif;
+    font-weight: 900; font-size: 16px;
+    padding: 14px 28px; border-radius: 999px;
+    text-decoration: none;
+    box-shadow: 0 4px 20px rgba(37,211,102,.3);
+    width: 100%; justify-content: center;
+  }
+  .email-cta {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: var(--deep); color: #fff;
+    font-family: 'Nunito', Arial, sans-serif;
+    font-weight: 900; font-size: 16px;
+    padding: 14px 28px; border-radius: 999px;
+    text-decoration: none; width: 100%; justify-content: center;
+  }
+  .phone-cta {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: var(--neon); color: var(--black);
+    font-family: 'Nunito', Arial, sans-serif;
+    font-weight: 900; font-size: 16px;
+    padding: 14px 28px; border-radius: 999px;
+    text-decoration: none; width: 100%; justify-content: center;
+  }
+
+  /* RESPONSE TIMES */
+  .response-strip {
+    background: var(--offwhite); border-radius: 12px;
+    padding: 20px; max-width: 640px; margin: 0 auto 0;
+    display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; text-align: center;
+  }
+  .response-item .ri-time { font-size: 18px; font-weight: 900; color: var(--forest); margin-bottom: 2px; }
+  .response-item .ri-label { font-size: 11px; font-weight: 800; color: #8aaa8e; letter-spacing: .06em; text-transform: uppercase; }
+
+  /* FAQ */
+  .faq-section { background: var(--offwhite); }
+  .faq-list { display: flex; flex-direction: column; gap: 10px; max-width: 640px; margin: 0 auto; }
+  .faq-item { background: var(--white); border-radius: var(--rs); overflow: hidden; border: 1px solid rgba(0,0,0,.06); }
+  .faq-q { width: 100%; background: none; border: none; padding: 17px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: left; font-family: inherit; font-weight: 900; font-size: 14px; color: var(--black); cursor: pointer; }
+  .faq-icon { width: 24px; height: 24px; background: var(--offwhite); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 16px; color: var(--forest); flex-shrink: 0; transition: transform .25s; }
+  .faq-item.open .faq-icon { transform: rotate(45deg); }
+  .faq-a { max-height: 0; overflow: hidden; transition: max-height .3s ease; }
+  .faq-item.open .faq-a { max-height: 300px; }
+  .faq-a-inner { padding: 0 16px 18px; font-size: 13px; font-weight: 700; color: #4a6e50; line-height: 1.65; }
+
+  /* FORM */
+  .form-section { background: var(--white); }
+  .contact-form { max-width: 640px; margin: 0 auto; }
+  .form-grid { display: grid; grid-template-columns: 1fr; gap: 14px; margin-bottom: 16px; }
+  .field-group label { display: block; font-size: 11px; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; color: var(--forest); margin-bottom: 6px; }
+  .field-group input, .field-group select, .field-group textarea {
+    width: 100%; border: 2px solid rgba(0,0,0,.1); border-radius: 10px;
+    padding: 13px 16px; font-family: inherit; font-size: 14px; font-weight: 700;
+    color: var(--black); background: var(--white); outline: none;
+    transition: border-color .15s; resize: none;
+  }
+  .field-group input:focus, .field-group textarea:focus, .field-group select:focus { border-color: var(--neon); }
+  .field-group textarea { height: 100px; }
+  .form-submit {
+    width: 100%; background: var(--neon); color: var(--black);
+    border: none; border-radius: var(--rs); padding: 16px;
+    font-family: inherit; font-size: 16px; font-weight: 900; cursor: pointer;
+  }
+  .form-success {
+    display: none; background: #f0fdf4; border: 2px solid #25D366;
+    border-radius: 12px; padding: 24px; text-align: center; margin-top: 16px;
+  }
+  .form-success.show { display: block; }
+  .form-success h3 { font-size: 18px; font-weight: 900; color: #1a7a3a; margin-bottom: 6px; }
+  .form-success p { font-size: 13px; font-weight: 700; color: #4a7a4e; }
+
+  /* WHATSAPP FLOAT */
+  .whatsapp-float { position: fixed; bottom: 24px; right: 16px; z-index: 300; }
+
+  @media(min-width:600px) {
+    .form-grid { grid-template-columns: 1fr 1fr; }
+    .contact-grid { grid-template-columns: 1fr; }
+    section { padding: 64px 32px; }
+  }
+
+  /* FOOTER - centered consistently (matches homepage / other pages) */
+  footer { text-align: center; }
+  .footer-logo { justify-content: center; }
+  .footer-creds { justify-content: center; }
+  .footer-links { justify-content: center; }
+
+  /* CENTER HEADINGS TO MATCH CENTERED CONTENT BELOW */
+  .faq-section .s-label, .faq-section .s-title { text-align: center; }
+  .faq-section .s-body { text-align: center; max-width: 640px; margin: 0 auto 28px; }
+  .form-section .s-label, .form-section .s-title { text-align: center; }
+  .form-section .s-body { text-align: center; max-width: 640px; margin: 0 auto 28px; }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PD1Y5LEYR2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PD1Y5LEYR2');
+  gtag('config', 'AW-18393480285');
+  function gtagReportConversion(sendTo, url) {
+    var callback = function () {
+      if (typeof(url) != 'undefined') {
+        window.location = url;
+      }
+    };
+    gtag('event', 'conversion', {
+        'send_to': sendTo,
+        'value': 1.0,
+        'currency': 'GBP',
+        'event_callback': callback
+    });
+    return false;
+  }
+</script>
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="index.html">
+    <div class="nav-mascot"><img src="images/asset-756c72f34ef3.png" alt="EV Monkey"></div>
+    <span class="nav-wordmark"><b>EV<em>Monkey</em></b></span>
+  </a>
+  <div class="nav-links">
+    <a href="index.html" class="">Home</a>
+    <a href="petrol-vs-ev.html" class="">Petrol vs EV</a>
+    <a href="pricing.html" class="">Pricing</a>
+    <a href="guides.html" class="">Guides</a>
+    <a href="contact.html" id="nav-contact" class="active">Contact</a>
+    <a href="commercial.html" class="">Commercial</a>
+  </div>
+  <div class="nav-right">
+    <a class="nav-cta" href="tel:+447519355304" onclick="return gtagReportConversion('AW-18393480285/HHl0CNGNt4UdEN342MJE', 'tel:+447519355304')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px;flex-shrink:0;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>07519 355304</a>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" class=""><span>Home</span><span>›</span></a>
+    <a href="petrol-vs-ev.html" class=""><span>Petrol vs EV</span><span>›</span></a>
+    <a href="pricing.html" class=""><span>Pricing</span><span>›</span></a>
+    <a href="guides.html" class=""><span>Guides</span><span>›</span></a>
+    <a href="contact.html" class="active"><span>Contact</span><span>›</span></a>
+    <a href="commercial.html" class=""><span>Commercial</span><span>›</span></a>
+  <a class="mobile-menu-cta" href="index.html#survey">See your price</a>
+</div>
+
+<section class="page-hero">
+  <div class="s-label">Get in touch</div>
+  <h1 class="s-title">We're real people.<br>Talk to us. ⚡</h1>
+  <p class="s-body">Questions about your install, your charger, or your quote — we're here. Pick whichever way works best for you.</p>
+</section>
+
+<!-- CONTACT OPTIONS -->
+<section class="contact-section">
+
+  <div class="contact-grid">
+
+    <!-- WHATSAPP -->
+    <div class="contact-card wa">
+      <div class="contact-card-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.533 5.862L.057 23.428a.5.5 0 0 0 .609.61l5.798-1.45A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.907 0-3.7-.512-5.24-1.406l-.374-.217-3.938.985.998-3.809-.24-.389A9.96 9.96 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+      </div>
+      <h3>WhatsApp us</h3>
+      <p>The fastest way to reach us. Send a message anytime — we typically reply within a few hours during business hours.</p>
+      <span class="contact-detail">07519 355 304</span>
+      <a class="wa-cta" href="https://wa.me/447519355304?text=Hi%20EV%20Monkey%21%20I%27d%20like%20to%20book%20a%20home%20EV%20charger%20installation.%20Can%20you%20help%3F" target="_blank">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.533 5.862L.057 23.428a.5.5 0 0 0 .609.61l5.798-1.45A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.907 0-3.7-.512-5.24-1.406l-.374-.217-3.938.985.998-3.809-.24-.389A9.96 9.96 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        Open WhatsApp ⚡
+      </a>
+    </div>
+
+    <!-- EMAIL -->
+    <div class="contact-card email">
+      <div class="contact-card-icon" style="color:#fff">✉️</div>
+      <h3>Email us</h3>
+      <p>For longer questions, photo submissions or anything you'd rather put in writing. We aim to reply within 24 hours.</p>
+      <a class="contact-detail" href="mailto:hello@evmonkey.co.uk">hello@evmonkey.co.uk</a>
+      <a class="email-cta" href="mailto:hello@evmonkey.co.uk">Send an email</a>
+    </div>
+
+    <!-- PHONE -->
+    <div class="contact-card phone">
+      <div class="contact-card-icon">📞</div>
+      <h3>Call us</h3>
+      <p>Prefer to speak to someone directly? Give us a call — Monday to Friday, 8am to 6pm.</p>
+      <a class="contact-detail" href="tel:+447519355304" onclick="return gtagReportConversion('AW-18393480285/HHl0CNGNt4UdEN342MJE', 'tel:+447519355304')">07519 355 304</a>
+      <a class="phone-cta" href="tel:+447519355304" onclick="return gtagReportConversion('AW-18393480285/HHl0CNGNt4UdEN342MJE', 'tel:+447519355304')">Call now</a>
+    </div>
+
+  </div>
+
+  <!-- RESPONSE TIMES -->
+  <div class="response-strip" style="margin-top:28px;">
+    <div class="response-item">
+      <div class="ri-time">~2 hrs</div>
+      <div class="ri-label">WhatsApp reply</div>
+    </div>
+    <div class="response-item">
+      <div class="ri-time">24 hrs</div>
+      <div class="ri-label">Email reply</div>
+    </div>
+    <div class="response-item">
+      <div class="ri-time">48 hrs</div>
+      <div class="ri-label">Install booking</div>
+    </div>
+  </div>
+
+</section>
+
+<!-- FAQ -->
+<section class="faq-section">
+  <div class="s-label">Common questions</div>
+  <h2 class="s-title">Before you get in touch.</h2>
+  <p class="s-body">These are the questions we get asked most — you might find your answer here.</p>
+  <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)"><span>Do I need a site visit before getting a price?</span><div class="faq-icon">+</div></button>
+      <div class="faq-a"><div class="faq-a-inner">No — we assess your installation remotely from photos of your consumer unit and proposed charger location. Most customers get a confirmed price within 24 hours without anyone visiting first.</div></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)"><span>What areas do you cover?</span><div class="faq-icon">+</div></button>
+      <div class="faq-a"><div class="faq-a-inner">We cover West Sussex, East Sussex, Surrey and South London. If you're unsure whether we reach your postcode, just drop us a WhatsApp and we'll confirm straight away.</div></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)"><span>How quickly can you install?</span><div class="faq-icon">+</div></button>
+      <div class="faq-a"><div class="faq-a-inner">Typically within 3–7 days of your booking being confirmed. We'll WhatsApp you within 48 hours of receiving your photos to confirm your price and lock in a date.</div></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)"><span>What photos do you need from me?</span><div class="faq-icon">+</div></button>
+      <div class="faq-a"><div class="faq-a-inner">Just two — your consumer unit (fuse box) with the cover open, and the wall where you'd like the charger mounted. Phone photos are perfect. You can send them via WhatsApp or email.</div></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)"><span>Is a 10% deposit required to book?</span><div class="faq-icon">+</div></button>
+      <div class="faq-a"><div class="faq-a-inner">Yes — once we've confirmed your price and you're happy to proceed, we take a 10% deposit via WhatsApp to secure your installation date. The remainder is due on the day of installation.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT FORM -->
+<section class="form-section">
+  <div class="s-label">Send a message</div>
+  <h2 class="s-title">Rather type it out?</h2>
+  <p class="s-body">Fill in the form below and we'll get back to you within 24 hours.</p>
+  <div class="contact-form">
+    <div class="form-grid">
+      <div class="field-group"><label>Your name</label><input type="text" id="cf-name" placeholder="First and last name"></div>
+      <div class="field-group"><label>Phone number</label><input type="tel" id="cf-phone" placeholder="07700 000000"></div>
+      <div class="field-group" style="grid-column:1/-1"><label>Email address</label><input type="email" id="cf-email" placeholder="you@example.com"></div>
+      <div class="field-group" style="grid-column:1/-1">
+        <label>What's your question about?</label>
+        <select id="cf-topic">
+          <option value="">Select one...</option>
+          <option>Booking an installation</option>
+          <option>Pricing and quotes</option>
+          <option>Which charger to choose</option>
+          <option>OZEV grant eligibility</option>
+          <option>Commercial enquiry</option>
+          <option>Something else</option>
+        </select>
+      </div>
+      <div class="field-group" style="grid-column:1/-1"><label>Your message</label><textarea id="cf-message" placeholder="Tell us what you'd like to know..."></textarea></div>
+    </div>
+    <button class="form-submit" onclick="submitForm()">Send message</button>
+    <div class="form-success" id="formSuccess">
+      <h3>✅ Message received!</h3>
+      <p>We'll get back to you within 24 hours. For anything urgent, <a href="https://wa.me/447519355304?text=Hi%20EV%20Monkey%21%20I%27d%20like%20to%20book%20a%20home%20EV%20charger%20installation.%20Can%20you%20help%3F" target="_blank" style="color:#1a7a3a;font-weight:900;">WhatsApp us directly</a>.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">
+    <div class="footer-mascot"><img src="images/asset-756c72f34ef3.png" alt="EV Monkey"></div>
+    <span class="footer-logo-text">EV<em>Monkey</em></span>
+  </div>
+  <p class="footer-sub">One-Stop-Shop for EV Chargers — No Monkey Business.<br>Based in West Sussex. OZEV Approved. NICEIC Registered.</p>
+  <div class="trust-badges">
+    <div class="trust-badge"><img src="images/asset-f974d4b0990b.png" alt="NICEIC Approved Contractor"></div>
+    <div class="trust-badge"><img src="images/asset-05dcabab9f4a.png" alt="Checkatrade Approved Member"></div>
+    <div class="trust-badge trust-badge-google"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="width:20px;height:20px;flex-shrink:0;">
+          <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+          <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+          <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
+          <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+        </svg><span>5.0 on Google</span></div>
+  </div>
+  <div class="footer-creds">
+    <span class="footer-cred">🛡️ OZEV Approved</span>
+    <span class="footer-cred">🔧 2 Year Guarantee</span>
+    <span class="footer-cred">💰 Fixed Prices</span>
+  </div>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="petrol-vs-ev.html">Petrol vs EV</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="guides.html">Guides</a>
+    <a href="contact.html">Contact</a>
+    <a href="commercial.html">Commercial</a>
+    <a href="#">Privacy</a>
+  </div>
+  <div class="footer-links" style="margin-top:8px;">
+    <span style="font-size:11px;font-weight:800;color:rgba(255,255,255,.3);letter-spacing:.08em;text-transform:uppercase;">Areas we serve</span>
+    <a href="ev-charger-installation-west-sussex.html">West Sussex</a>
+    <a href="ev-charger-installation-east-sussex.html">East Sussex</a>
+    <a href="ev-charger-installation-surrey.html">Surrey</a>
+  </div>
+  <p class="footer-signoff">© 2026 EV Monkey · West Sussex · South East · <em>No monkey business.</em><br>
+  <span style="font-size:12px;color:rgba(255,255,255,.5);font-weight:600;">EV Monkey is a trading name of ENRG Electrical Group Ltd · Company No. 16380762</span></p>
+</footer>
+<script>
+function toggleMenu() {
+  const h = document.getElementById('hamburger');
+  const m = document.getElementById('mobileMenu');
+  h.classList.toggle('open');
+  m.classList.toggle('open');
+  document.body.style.overflow = m.classList.contains('open') ? 'hidden' : '';
+}
+</script>
+
+<!-- WHATSAPP FLOAT -->
+<div class="whatsapp-float">
+  <a href="https://wa.me/447519355304?text=Hi%20EV%20Monkey%21%20I%27d%20like%20to%20book%20a%20home%20EV%20charger%20installation.%20Can%20you%20help%3F" target="_blank" onclick="gtag('event','conversion',{'send_to':'AW-18393480285/6b6dCN6-sIUdEN342MJE','value':1.0,'currency':'GBP'});" class="whatsapp-btn" aria-label="Chat on WhatsApp">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.533 5.862L.057 23.428a.5.5 0 0 0 .609.61l5.798-1.45A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.907 0-3.7-.512-5.24-1.406l-.374-.217-3.938.985.998-3.809-.24-.389A9.96 9.96 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+    WhatsApp us ⚡
+  </a>
+</div>
+
+<script>
+function toggleFaq(btn) {
+  var item = btn.closest('.faq-item');
+  var isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(function(el){ el.classList.remove('open'); });
+  if (!isOpen) item.classList.add('open');
+}
+function submitForm() {
+  var name = document.getElementById('cf-name').value.trim();
+  var phone = document.getElementById('cf-phone').value.trim();
+  var email = document.getElementById('cf-email').value.trim();
+  var topic = document.getElementById('cf-topic').value;
+  var message = document.getElementById('cf-message').value.trim();
+
+  if (!name || !email || !phone) {
+    alert('Please fill in your name, email and phone number so we can get back to you.');
+    return;
+  }
+
+  var formData = new FormData();
+  formData.append('access_key', 'c72bcd02-004f-48a7-8ea7-c82abd47b85e');
+  formData.append('subject', 'New EV Monkey Contact Form Enquiry');
+  formData.append('from_name', 'EV Monkey Website');
+  formData.append('name', name);
+  formData.append('email', email);
+  formData.append('Phone', phone);
+  formData.append('Topic', topic || 'Not selected');
+  formData.append('Message', message || 'No message provided');
+  formData.append('Source', 'Contact page form');
+
+  var submitBtn = document.querySelector('.form-submit');
+  if (submitBtn) { submitBtn.innerText = 'Sending...'; submitBtn.disabled = true; }
+
+  fetch('https://api.web3forms.com/submit', {
+    method: 'POST',
+    body: formData
+  })
+  .then(function(r) { return r.json(); })
+  .then(function(res) {
+    if (res.success) {
+      document.getElementById('formSuccess').classList.add('show');
+      if (submitBtn) submitBtn.style.display = 'none';
+    } else {
+      console.error('Web3Forms error:', JSON.stringify(res));
+      if (submitBtn) { submitBtn.innerText = 'Send message'; submitBtn.disabled = false; }
+      alert('Something went wrong — please WhatsApp us on 07519 355304.');
+    }
+  })
+  .catch(function(err) {
+    console.error('Submission error:', err);
+    if (submitBtn) { submitBtn.innerText = 'Send message'; submitBtn.disabled = false; }
+    alert('Something went wrong — please WhatsApp us on 07519 355304.');
+  });
+}
+function toggleMenu() {
+  var h = document.getElementById('hamburger');
+  var m = document.getElementById('mobileMenu');
+  h.classList.toggle('open');
+  m.classList.toggle('open');
+  document.body.style.overflow = m.classList.contains('open') ? 'hidden' : '';
+}
+</script>
+</body>
+</html>
